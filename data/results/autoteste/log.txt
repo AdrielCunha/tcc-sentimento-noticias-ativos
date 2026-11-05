@@ -1,0 +1,87 @@
+== PRIMARIA (S_prob -> r, lag 1)
+ ativo  causa efeito  lags_BIC      F      p estavel  LjungBox_p  primaria  p_placebo_circular  F_placebo_p95  q_FDR
+PETR4 S_prob      r         1 0.2993 0.5844     NaN         NaN      True              0.5754         3.5407    NaN
+  BTC S_prob      r         1 1.8398 0.1752     NaN         NaN      True              0.2028         3.5042    NaN
+  ETH S_prob      r         1 0.0005 0.9818     NaN         NaN      True              0.9870         3.5608    NaN
+
+== Granger exploratorio com q < 0.10
+ Empty DataFrame
+Columns: [ativo, causa, efeito, lags_BIC, F, p, estavel, LjungBox_p, primaria, p_placebo_circular, F_placebo_p95, q_FDR]
+Index: []
+
+== CCF pre-branqueada: 38 de 720 lags fora da banda (acaso esperado: 36)
+ ativo         x     y  lag    ccf  banda  AR_x  ccf_bruta
+PETR4    S_prob     r   -5  0.060  0.057     2      0.054
+PETR4   S_count     r    1 -0.073  0.057     1     -0.073
+PETR4   S_count     r    2  0.063  0.057     1      0.009
+PETR4   S_count     r    6  0.065  0.057     1      0.014
+PETR4   S_count     r    7 -0.074  0.057     1     -0.069
+PETR4       D_t abs_r   -6  0.059  0.057     1      0.063
+PETR4     log_N     r   -3  0.064  0.057     1      0.057
+PETR4 tom_gdelt     r    3 -0.065  0.057     2     -0.059
+PETR4 tom_gdelt abs_r   -5 -0.074  0.057     2     -0.089
+VALE3     log_N     r   -2  0.061  0.057     1      0.036
+VALE3     log_N     r    4  0.079  0.057     1      0.095
+VALE3     log_N abs_r   -5  0.059  0.057     1      0.056
+ITUB4     log_N abs_r    4  0.064  0.058     5      0.066
+ITUB4 tom_gdelt     r    7  0.096  0.057     1      0.094
+ITUB4 tom_gdelt abs_r    7  0.088  0.057     1      0.081
+  BTC   S_count     r   10  0.062  0.047     1      0.028
+  BTC   S_count abs_r    9 -0.065  0.047     1     -0.070
+  BTC       D_t     r   -4 -0.055  0.048     2     -0.055
+  BTC     log_N     r   -4 -0.061  0.047     1     -0.015
+  BTC     log_N     r   -3  0.049  0.047     1      0.019
+  BTC     log_N     r    1  0.048  0.047     1      0.042
+  BTC     log_N abs_r   -8 -0.053  0.047     1     -0.018
+  BTC     log_N abs_r    8 -0.054  0.047     1      0.018
+  BTC     log_N abs_r    9  0.048  0.047     1      0.061
+  BTC tom_gdelt abs_r    5 -0.073  0.047     1     -0.047
+  ETH    S_prob     r    4  0.072  0.047     1      0.065
+  ETH    S_prob     r    5 -0.048  0.047     1     -0.023
+  ETH    S_prob     r    9 -0.064  0.047     1     -0.067
+  ETH    S_prob abs_r   -7  0.054  0.047     1      0.022
+  ETH    S_prob abs_r    6  0.048  0.047     1      0.060
+  ETH   S_count     r    2  0.058  0.047     1      0.074
+  ETH   S_count abs_r   -2  0.056  0.047     1      0.040
+  ETH   S_count abs_r   -1 -0.051  0.047     1     -0.026
+  ETH       D_t     r   -6  0.059  0.047     1      0.056
+  ETH       D_t abs_r    4  0.048  0.047     1      0.050
+  ETH     log_N     r   -5 -0.059  0.047     1     -0.068
+  ETH tom_gdelt     r   -7  0.048  0.047     1      0.053
+  ETH tom_gdelt abs_r   -8  0.061  0.047     1      0.041
+
+== HAR-RV
+ ativo   termo  coef_padronizado  p_HAC  R2_HAR  R2_HAR_mais_noticia  p_placebo_dR2
+PETR4   log_N            0.0165 0.5516  0.0533               0.0568         0.3926
+PETR4     D_t            0.0116 0.7159  0.0533               0.0568         0.3926
+PETR4   abs_S           -0.0041 0.8853  0.0533               0.0568         0.3926
+PETR4 abs_tom           -0.0557 0.0677  0.0533               0.0568         0.3926
+VALE3   log_N            0.0171 0.5737  0.0533               0.0535         0.5524
+ITUB4   log_N            0.0301 0.2920  0.0207               0.0216         0.6054
+ITUB4 abs_tom            0.0012 0.9701  0.0207               0.0216         0.6054
+  BTC   log_N            0.0046 0.8412  0.0463               0.0466         0.9760
+  BTC     D_t           -0.0101 0.6854  0.0463               0.0466         0.9760
+  BTC   abs_S           -0.0021 0.9274  0.0463               0.0466         0.9760
+  BTC abs_tom            0.0116 0.6214  0.0463               0.0466         0.9760
+  ETH   log_N            0.0130 0.5566  0.0450               0.0468         0.5425
+  ETH     D_t            0.0292 0.2454  0.0450               0.0468         0.5425
+  ETH   abs_S            0.0038 0.8709  0.0450               0.0468         0.5425
+  ETH abs_tom           -0.0273 0.1784  0.0450               0.0468         0.5425
+
+== Placebo cruzado
+ sentimento_de retorno_de    n  F_lag1      p
+        PETR4        BTC 1165  0.0200 0.8877
+          BTC      PETR4 1165  0.3491 0.5548
+          ETH      ITUB4 1165  0.3912 0.5318
+
+== Decomposicao S_prob -> r (exploratorio)
+ ativo trecho    n  lags  q_FDR  coef_S_lag1  soma_coef_S  p_conjunto_S_HAC
+PETR4   tudo 1164     1 0.9913       0.0003       0.0003            0.5644
+PETR4  antes  749     1 0.9913       0.0006       0.0006            0.3753
+PETR4 depois  415     1 0.9913      -0.0002      -0.0002            0.7571
+  BTC   tudo 1703     1 0.9913      -0.0007      -0.0007            0.1611
+  BTC  antes 1096     1 0.9913      -0.0007      -0.0007            0.2554
+  BTC depois  607     1 0.9913      -0.0006      -0.0006            0.4229
+  ETH   tudo 1703     1 0.9967      -0.0000      -0.0000            0.9817
+  ETH  antes 1096     1 0.9967      -0.0004      -0.0004            0.7103
+  ETH depois  607     1 0.9967       0.0007       0.0007            0.5706

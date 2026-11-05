@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+
+# GKG bruto do BigQuery (107 MB, acima do limite do GitHub); regeneravel com coletar_bigquery.py.
+# Os sentimento_*.parquet ja contem tudo o que as analises usam (titulo, url, tom + probabilidades).
+data/raw/gkg_*.parquet
+data/raw/cvm/
+data/raw/noticias/
+data/raw/precos/
+data/raw/log_*.txt
+data/processed/log_*.txt
+
+# anotacao humana cega em andamento: o gabarito tem a previsao do modelo
+data/results/anotacao/
+
+# plano de junho/2026, substituido pelo README
+PLANO_IMPLEMENTACAO.md
+notebooks/

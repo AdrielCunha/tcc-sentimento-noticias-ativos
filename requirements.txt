@@ -1,0 +1,17 @@
+# Python 3.14. Versoes usadas na execucao de 11/2026.
+pandas==3.0.0
+numpy==2.3.5
+scipy==1.17.0
+statsmodels==0.14.6
+scikit-learn==1.8.0
+pyarrow==25.0.0
+openpyxl==3.1.5
+requests==2.34.2
+yfinance==1.6.0
+# FinBERT (CPU basta; ~3 h para todas as manchetes)
+transformers==5.22.1
+torch==2.15.0
+# so para refazer a coleta do GDELT no BigQuery
+google-cloud-bigquery==3.47.0
+pydata-google-auth==1.9.1
+db-dtypes==1.9.0
