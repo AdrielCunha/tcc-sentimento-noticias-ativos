@@ -112,6 +112,11 @@ amostra = urls.sample(N_AMOSTRA, random_state=SEED).reset_index(drop=True)
 # em paralelo: a amostra cai em centenas de dominios diferentes, e o tempo e quase todo espera de rede
 with ThreadPoolExecutor(PARALELO) as ex:
     situacoes = list(ex.map(situacao, amostra["url"]))
+# 429 pode ser efeito do proprio acesso paralelo ao mesmo dominio: segunda tentativa, em serie e devagar
+for i, (cat, cod, final) in enumerate(situacoes):
+    if cod == 429:
+        time.sleep(2)
+        situacoes[i] = situacao(amostra.at[i, "url"])
 res = pd.DataFrame([{"url": linha["url"], "ativo": linha["ativo"], "ano": linha["data"].year,
                      "dominio": urlparse(linha["url"]).netloc.removeprefix("www."), "categoria": cat,
                      "codigo": cod, "url_final": final}

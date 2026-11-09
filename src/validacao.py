@@ -1,7 +1,10 @@
 """Fase 4.4 (reduzida para o prazo) — validacao humana do classificador, com ate 3 anotadores.
 
     python src/validacao.py amostrar   -> data/results/anotacao/*.xlsx (uma planilha por anotador) + gabarito.csv
+    python src/validacao.py refazer    -> regrava as planilhas no layout atual, sem perder o que ja foi marcado
     python src/validacao.py avaliar    -> concordancia entre anotadores + desempenho do modelo
+
+Layout: 4 colunas coloridas, uma por resposta; o anotador marca um X em uma delas (sem digitar rotulo).
 
 Amostra: 700 manchetes (PETR4 170, ITUB4 90, VALE3 90, BTC 210, ETH 140), estratificadas pela classe prevista
 para nao vir quase tudo neutro. Nao depende da classificacao completa: sorteia candidatos direto do GKG
@@ -22,8 +25,8 @@ from collections import Counter
 import numpy as np
 import pandas as pd
 from openpyxl import Workbook
-from openpyxl.styles import Alignment, Font
-from openpyxl.worksheet.datavalidation import DataValidation
+from openpyxl.formatting.rule import FormulaRule
+from openpyxl.styles import Alignment, Font, PatternFill
 from sklearn.metrics import classification_report, cohen_kappa_score, confusion_matrix
 
 from config import RAW_DIR, RESULTS_DIR, SEED, TODOS_ATIVOS
@@ -46,6 +49,11 @@ def ordem_por_prefixo(df, seed):
 ANOTADORES = ["anotador_1_principal", "anotador_2", "anotador_3"]
 ROTULOS = ["pos", "neg", "neu", "na"]
 MAPA = {"p_pos": "pos", "p_neg": "neg", "p_neu": "neu"}
+# uma coluna por resposta: (cabecalho, cor do cabecalho, cor das celulas)
+COLUNAS = {"pos": ("POSITIVA\nboa para quem\ntem o ativo", "63BE7B", "E2F2E6"),
+           "neg": ("NEGATIVA\nruim para quem\ntem o ativo", "F8696B", "FCE4E4"),
+           "neu": ("NEUTRA\ninformativa,\nsem lado claro", "9DC3E6", "E6EFF8"),
+           "na": ("NÃO É SOBRE\nO ATIVO\n(assunto é outro)", "FFC000", "FFF2CC")}
 
 
 INSTRUCOES = """COMO ANOTAR (leia antes de começar — leva 3 minutos)
@@ -54,11 +62,12 @@ Faça NA ORDEM das linhas, de cima para baixo. Pode parar e continuar depois qua
 feita já conta, e a ordem foi montada para que qualquer trecho inicial seja uma amostra equilibrada.
 META: __META__
 
-Para cada manchete, escolha na coluna "rotulo" (lista suspensa) UMA opção:
-  pos = a manchete é BOA para quem tem o ativo (a ação da empresa, ou a criptomoeda)
-  neg = a manchete é RUIM para quem tem o ativo
-  neu = informativa, sem lado claro
-  na  = a manchete NÃO é sobre o ativo (a empresa só aparece de passagem, ou o assunto é outro)
+Para cada manchete, marque um X em UMA das 4 colunas coloridas:
+  POSITIVA (verde)               = a manchete é BOA para quem tem o ativo (a ação da empresa, ou a criptomoeda)
+  NEGATIVA (vermelho)            = a manchete é RUIM para quem tem o ativo
+  NEUTRA (azul)                  = informativa, sem lado claro
+  NÃO É SOBRE O ATIVO (amarelo)  = a empresa só aparece de passagem, ou o assunto é outro
+A coluna "conferência" avisa se a linha ficou com mais de um X.
 
 Ponto de vista: imagine que você tem o ativo da coluna "ativo" (PETR4 = Petrobras, ITUB4 = Itaú,
 VALE3 = Vale, BTC = Bitcoin, ETH = Ethereum). Lendo SÓ a manchete, ela sugere algo bom, ruim ou nada?
@@ -67,27 +76,29 @@ Regras:
 1. Julgue só pela manchete. Não pesquise a notícia.
 2. Lado bom e lado ruim na mesma manchete: escolha o que predomina. Se ficar equilibrado: neu.
 3. Previsão também conta: "Bitcoin pode chegar a US$ 100 mil" = pos; "analistas temem queda" = neg.
-4. Pergunta ou análise sem direção ("Bitcoin price analysis", "o que esperar da Petrobras") = neu.
-5. Se a empresa não é o assunto da manchete, use na — mesmo que ela seja citada.
+4. Pergunta ou análise sem direção ("Bitcoin price analysis", "o que esperar da Petrobras") = NEUTRA.
+5. Se a empresa não é o assunto da manchete, marque NÃO É SOBRE O ATIVO, mesmo que ela seja citada.
 6. Não existe resposta certa. Use seu julgamento e seja consistente do começo ao fim.
 7. Não converse com os outros anotadores sobre as respostas até todos terminarem.
 8. Dúvida? Escolha a melhor opção e, se quiser, escreva na coluna "observacao".
 
 Exemplos:
-  PETR4  "Petrobras tem lucro recorde no trimestre"                         -> pos
-  PETR4  "Petrobras é multada em R$ 1 bilhão pelo Ibama"                    -> neg
-  PETR4  "Petrobras divulga calendário de resultados de 2025"               -> neu
-  PETR4  "'Ficha limpa é uma grande lei', afirma leitor"                    -> na
-  ITUB4  "Itaú anuncia dividendos extraordinários"                          -> pos
-  ITUB4  "MPT abre inquérito sobre financeira de Magalu e Itaú"             -> neg
-  BTC    "Bitcoin crashes 20% as exchange collapses"                        -> neg
-  BTC    "Bitcoin rallies to new all-time high"                             -> pos
-  BTC    "Bitcoin price today: BTC trades at $96,000"                       -> neu
-  ETH    "BlackRock buys $276 million worth of Ethereum"                    -> pos
+  PETR4  "Petrobras tem lucro recorde no trimestre"                         -> POSITIVA
+  PETR4  "Petrobras é multada em R$ 1 bilhão pelo Ibama"                    -> NEGATIVA
+  PETR4  "Petrobras divulga calendário de resultados de 2025"               -> NEUTRA
+  PETR4  "'Ficha limpa é uma grande lei', afirma leitor"                    -> NÃO É SOBRE O ATIVO
+  ITUB4  "Itaú anuncia dividendos extraordinários"                          -> POSITIVA
+  ITUB4  "MPT abre inquérito sobre financeira de Magalu e Itaú"             -> NEGATIVA
+  BTC    "Bitcoin crashes 20% as exchange collapses"                        -> NEGATIVA
+  BTC    "Bitcoin rallies to new all-time high"                             -> POSITIVA
+  BTC    "Bitcoin price today: BTC trades at $96,000"                       -> NEUTRA
+  ETH    "BlackRock buys $276 million worth of Ethereum"                    -> POSITIVA
 """
 
 
-def planilha(df, caminho, meta):
+def planilha(df, caminho, meta, ja_marcado=None):
+    """df: id, ativo, title. ja_marcado: Series id -> rotulo, para regravar sem perder o que foi feito."""
+    ja_marcado = {} if ja_marcado is None else ja_marcado
     wb = Workbook()
     ins = wb.active
     ins.title = "instrucoes"
@@ -97,21 +108,58 @@ def planilha(df, caminho, meta):
     ins["A1"].font = Font(bold=True)
     ws = wb.create_sheet("anotacao")
     wb.active = 1
-    ws.append(["id", "ativo", "manchete", "rotulo", "observacao"])
+    ws.append(["id", "ativo", "manchete", *(c[0] for c in COLUNAS.values()), "conferência", "observacao"])
     for r in df.itertuples():
-        ws.append([r.id, r.ativo, r.title, None, None])
-    dv = DataValidation(type="list", formula1=f'"{",".join(ROTULOS)}"', allow_blank=True,
-                        error="Use pos, neg, neu ou na", showErrorMessage=True)
-    ws.add_data_validation(dv)
-    dv.add(f"D2:D{len(df) + 1}")
-    for col, larg in zip("ABCDE", (6, 8, 95, 10, 30)):
+        marca = ja_marcado.get(r.id)
+        ws.append([r.id, r.ativo, r.title, *("X" if marca == k else None for k in COLUNAS), None, None])
+    n = len(df) + 1
+    for i in range(2, n + 1):
+        ws[f"H{i}"] = f'=IF(COUNTA(D{i}:G{i})>1,"ERRO: só 1 X",IF(COUNTA(D{i}:G{i})=1,"ok",""))'
+    for col, (_, forte, clara) in zip("DEFG", COLUNAS.values()):
+        ws[f"{col}1"].fill = PatternFill("solid", fgColor=forte)
+        for (c,) in ws.iter_rows(min_row=2, max_row=n, min_col=ord(col) - 64, max_col=ord(col) - 64):
+            c.fill = PatternFill("solid", fgColor=clara)
+            c.alignment = Alignment(horizontal="center", vertical="center")
+            c.font = Font(bold=True, size=12)
+    # linha com mais de um X fica vermelha inteira
+    ws.conditional_formatting.add(f"A2:I{n}", FormulaRule(formula=[f"COUNTA($D2:$G2)>1"],
+                                                          fill=PatternFill("solid", fgColor="FF9999")))
+    for col, larg in zip("ABCDEFGHI", (6, 8, 80, 14, 14, 14, 14, 13, 30)):
         ws.column_dimensions[col].width = larg
+    ws.row_dimensions[1].height = 48
     for c in ws[1]:
         c.font = Font(bold=True)
-    for linha in ws.iter_rows(min_row=2, min_col=3, max_col=3):
-        linha[0].alignment = Alignment(wrap_text=True, vertical="top")
-    ws.freeze_panes = "A2"
+        c.alignment = Alignment(horizontal="center", vertical="center", wrap_text=True)
+    for (c,) in ws.iter_rows(min_row=2, max_row=n, min_col=3, max_col=3):
+        c.alignment = Alignment(wrap_text=True, vertical="center")
+    ws.freeze_panes = "D2"
     wb.save(caminho)
+
+
+def ler_rotulos(arq):
+    """Series id -> rotulo, so das linhas marcadas. Le o layout de X e o antigo (coluna "rotulo").
+    Linha com mais de um X e erro: para com a lista das linhas a corrigir."""
+    x = pd.read_excel(arq, sheet_name="anotacao")
+    if "rotulo" in x:
+        return x.dropna(subset=["rotulo"]).set_index("id")["rotulo"].astype(str).str.strip().str.lower()
+    marcas = x[[c[0] for c in COLUNAS.values()]].notna()
+    marcas.columns = list(COLUNAS)
+    duplas = x.loc[marcas.sum(axis=1) > 1, "id"].tolist()
+    assert not duplas, f"{arq.name}: mais de um X nas linhas de id {duplas}"
+    feitas = marcas.any(axis=1)
+    return pd.Series(marcas[feitas].idxmax(axis=1).values, index=x.loc[feitas, "id"].values, name="rotulo")
+
+
+def refazer():
+    for k, nome in enumerate(ANOTADORES):
+        arq = DIR / f"{nome}.xlsx"
+        x = pd.read_excel(arq, sheet_name="anotacao").rename(columns={"manchete": "title"})
+        feito = ler_rotulos(arq)
+        meta = (f"no mínimo as {N_MIN_PRINCIPAL} primeiras; as {len(x)} se der (~30 s por manchete)" if k == 0 else
+                f"no mínimo as {N_MIN_OUTROS} primeiras; as {len(x)} se der (~30 s por manchete)")
+        planilha(x, arq, meta, feito.to_dict())
+        assert ler_rotulos(arq).to_dict() == feito.to_dict(), f"{nome}: marcacoes mudaram ao regravar"
+        print(f"{nome}: {len(x)} manchetes, {len(feito)} ja marcadas preservadas")
 
 
 def amostrar():
@@ -171,8 +219,7 @@ def avaliar():
     for nome in ANOTADORES:
         arq = DIR / f"{nome}.xlsx"
         if arq.exists():
-            x = pd.read_excel(arq, sheet_name="anotacao").dropna(subset=["rotulo"])
-            rot[nome] = x.set_index("id")["rotulo"].str.strip().str.lower()
+            rot[nome] = ler_rotulos(arq)
     tab = pd.DataFrame(rot).reindex(gab["id"])
     invalidos = ~tab.isin(ROTULOS + [np.nan]) & tab.notna()
     assert not invalidos.any().any(), f"rotulos invalidos: {tab[invalidos.any(axis=1)]}"
@@ -211,4 +258,4 @@ def avaliar():
 
 
 if __name__ == "__main__":
-    {"amostrar": amostrar, "avaliar": avaliar}[sys.argv[1]]()
+    {"amostrar": amostrar, "refazer": refazer, "avaliar": avaliar}[sys.argv[1]]()
