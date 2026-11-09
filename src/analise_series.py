@@ -21,7 +21,10 @@ relacao"; o que der significativo ali e falso positivo do procedimento. Saida em
 
 Saida: data/results/*.csv
 
-    python src/analise_series.py [--autoteste]
+    python src/analise_series.py [--autoteste [--semente=K]]
+
+--semente=K muda a semente do autoteste e grava em data/results/autoteste/semente_K/ (taxa de falso
+positivo em varias sementes: src/autoteste_sementes.py).
 """
 import sys
 import warnings
@@ -40,13 +43,16 @@ from estatistica import ccf, granger_F, prebranquear
 from config import (ALPHA_FDR, LAGS_CCF_MAX, N_PERMUTACOES, PROCESSED_DIR, RESULTS_DIR, SEED, TODOS_ATIVOS)
 
 warnings.filterwarnings("ignore")
-rng = np.random.default_rng(SEED)
+SEMENTE = next((int(a.split("=")[1]) for a in sys.argv if a.startswith("--semente=")), None)
+rng = np.random.default_rng(SEED if SEMENTE is None else SEMENTE)
 MAX_LACUNA = 0.20
 XS = ["S_prob", "S_count", "D_t", "log_N", "tom_gdelt"]
 YS = ["r", "abs_r"]
 PARES_PLACEBO = {"PETR4": "BTC", "BTC": "PETR4", "ITUB4": "ETH", "ETH": "ITUB4"}
 AUTOTESTE = "--autoteste" in sys.argv
 SAIDA = RESULTS_DIR / "autoteste" if AUTOTESTE else RESULTS_DIR
+if SEMENTE is not None:
+    SAIDA = SAIDA / f"semente_{SEMENTE}"
 CORTE_ESTABILIDADE = "2025-01-01"  # decomposicao: o padrao se repete nas duas metades do periodo?
 
 
@@ -67,7 +73,7 @@ def carregar(ativo):
     return p, imput
 
 
-diag, contemp, ccfs, granger, placebos, har, cobertura = [], [], [], [], [], [], []
+diag, contemp, ccfs, granger, placebos, har, cobertura, nulos_primaria = [], [], [], [], [], [], [], []
 paineis = {}
 for ativo in TODOS_ATIVOS:
     try:
@@ -134,6 +140,7 @@ for ativo in TODOS_ATIVOS:
                                 "p": stats.f.sf(F1, 1, n - 4), "primaria": True,
                                 "p_placebo_circular": (1 + np.sum(np.array(nulos) >= F1)) / (1 + N_PERMUTACOES),
                                 "F_placebo_p95": np.percentile(nulos, 95)})
+                nulos_primaria += [{"ativo": ativo, "F_nulo": f, "F_observado": F1} for f in nulos]  # figura
 
     # 5.9 — HAR-RV
     v = p["abs_r"]
@@ -192,7 +199,8 @@ for ativo, outro in PARES_PLACEBO.items():
 
 SAIDA.mkdir(parents=True, exist_ok=True)
 saidas = {"diagnostico": diag, "correlacao_contemporanea": contemp, "ccf": ccfs, "granger": g,
-          "placebo_cruzado": placebos, "har_rv": har, "cobertura": cobertura, "decomposicao_granger": decomp}
+          "placebo_cruzado": placebos, "har_rv": har, "cobertura": cobertura, "decomposicao_granger": decomp,
+          "placebo_nulos_primaria": nulos_primaria}
 for nome, dados in saidas.items():
     pd.DataFrame(dados).to_csv(SAIDA / f"{nome}.csv", index=False)
 

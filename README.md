@@ -53,7 +53,13 @@ recria. Para estimar o custo antes de rodar: `python src/coletar_bigquery.py --p
 | 7 | `estudo_eventos.py` | estudo de eventos (CVM e sentimento extremo), BMP + Corrado + FDR | `data/results/eventos_*.csv` |
 | 8 | `volume_volatilidade.py` | volume de notícias em dias de movimento brusco, defasagem | `data/results/volume_*.csv` |
 | 9 | `descritivas.py` | números descritivos citados no artigo | `data/results/descritivas_*.csv` |
+| 10 | `figuras.py` | figuras do artigo (CCF bruta × pré-branqueada, placebo) | `graficos/*.pdf` |
+| — | `autoteste_sementes.py` | autoteste em 50 sementes: taxa de falso positivo de cada teste | `data/results/autoteste/sementes_resumo.csv` |
+| — | `medir_texto_completo.py` | URLs que ainda abrem, tamanho do texto completo, custo de 512 tokens | `data/results/texto_completo_*.csv` |
 | — | `validacao.py` | amostra e avalia a anotação humana (kappa, alfa de Krippendorff) | `data/results/anotacao/` |
+
+Os três últimos não estão no `rodar_tudo.py`: `autoteste_sementes.py` leva ~1 h e `medir_texto_completo.py`
+acessa uma amostra de 1.000 páginas de notícia, cujo resultado muda com o tempo.
 
 Apoio: `config.py` (parâmetros), `estatistica.py` (Granger F, pré-branqueamento, CCF).
 
@@ -79,4 +85,3 @@ requisições por limitação de taxa. Esses scripts não fazem parte do pipelin
 
 - `data/results/anotacao/` está fora do repositório até o fim da anotação humana, que é cega: o gabarito
   contém a previsão do modelo.
-- Figuras do artigo.

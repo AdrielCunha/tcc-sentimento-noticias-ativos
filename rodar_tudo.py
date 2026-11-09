@@ -25,7 +25,7 @@ if a.coletar:
 if a.coletar or a.sentimento:
     etapas += [["sentimento.py"]]
 etapas += [["indice.py"], ["analise_series.py"], ["analise_series.py", "--autoteste"], ["estudo_eventos.py"],
-           ["volume_volatilidade.py"], ["descritivas.py"]]
+           ["volume_volatilidade.py"], ["descritivas.py"], ["figuras.py"]]
 
 for etapa in etapas:
     print(f"\n=== {' '.join(etapa)}", flush=True)
