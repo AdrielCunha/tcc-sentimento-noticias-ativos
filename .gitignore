@@ -16,3 +16,6 @@ data/results/anotacao/
 # plano de junho/2026, substituido pelo README
 PLANO_IMPLEMENTACAO.md
 notebooks/
+
+# autoteste por semente (12 MB; regeneravel com autoteste_sementes.py). Fica o resumo.
+data/results/autoteste/semente_*/
