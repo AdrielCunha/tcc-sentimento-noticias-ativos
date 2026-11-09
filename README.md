@@ -53,7 +53,8 @@ recria. Para estimar o custo antes de rodar: `python src/coletar_bigquery.py --p
 | 7 | `estudo_eventos.py` | estudo de eventos (CVM e sentimento extremo), BMP + Corrado + FDR | `data/results/eventos_*.csv` |
 | 8 | `volume_volatilidade.py` | volume de notícias em dias de movimento brusco, defasagem | `data/results/volume_*.csv` |
 | 9 | `descritivas.py` | números descritivos citados no artigo | `data/results/descritivas_*.csv` |
-| 10 | `figuras.py` | figuras do artigo (CCF bruta × pré-branqueada, placebo) | `graficos/*.pdf` |
+| 10 | `maiores_movimentos.py` | 20 maiores altas e quedas de cada ativo × sentimento antes e depois; manchete mais repetida | `data/results/maiores_movimentos*` |
+| 11 | `figuras.py` | figuras do artigo (CCF, placebo, maiores movimentos) | `graficos/*.pdf` |
 | — | `autoteste_sementes.py` | autoteste em 50 sementes: taxa de falso positivo de cada teste | `data/results/autoteste/sementes_resumo.csv` |
 | — | `medir_texto_completo.py` | URLs que ainda abrem, tamanho do texto completo, custo de 512 tokens | `data/results/texto_completo_*.csv` |
 | — | `validacao.py` | amostra e avalia a anotação humana (kappa, alfa de Krippendorff) | `data/results/anotacao/` |

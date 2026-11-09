@@ -1,0 +1,101 @@
+ativo,sentido,data,retorno_%,S_prob_vespera,S_prob_dia,S_prob_seguinte,N_t,manchete_mais_repetida,repeticoes
+PETR4,alta,2022-10-03,7.68368257520124,-0.5210590512624809,-0.231911312510962,-0.2231741574779152,114,Lula e Bolsonaro disputarão 2º turno na corrida presidencial,5
+PETR4,alta,2022-08-12,7.163192395947091,-0.5313230176072787,-0.4681810233243076,-0.5319429200009576,112,Governo Bolsonaro tacha atos na USP como iniciativa da oposição,5
+PETR4,alta,2024-08-26,7.013088091167639,-0.421888206154108,-0.2770650561080511,-0.1629340866545461,132,Governo prepara decreto com medidas para tentar reduzir o preço do gás natural no País,5
+PETR4,alta,2022-06-27,6.23011145817137,-0.5061768780822956,-0.4287672979119806,-0.3945381003987351,301,Comitê aprova Andrade para presidência da Petrobras; falta respaldo do conselho,6
+PETR4,alta,2023-01-17,5.97432063679328,-0.4701592106228837,-0.3418465626559087,-0.1705956699398274,35,Nova presidenta do BB promete conciliar atuação comercial e social,4
+PETR4,alta,2022-05-04,5.84249057757516,-0.4104471531111833,-0.4773348292128907,-0.3595445546563025,45,"Dólar sobe e Bolsa cai, com expectativa por decisões sobre juros no Brasil e nos Estados Unidos",2
+PETR4,alta,2022-07-29,5.60050518981671,-0.4061983467895636,-0.3083605275702818,-0.36669436068489,192,"Petrobras aprova pagamento recorde de R$ 87,8 bilhões em dividendos",5
+PETR4,alta,2023-08-23,5.18812967919036,-0.377475080946297,-0.24180242470983,-0.2929811050074504,90,AGU abre caminho para exploração de petróleo na foz do Rio Amazonas,5
+PETR4,alta,2022-04-07,5.06131928553944,-0.4479173945211288,-0.2835113618772623,-0.3395331355708617,179,Governo indica José Mauro Ferreira Coelho para a presidência da Petrobras,5
+PETR4,alta,2022-08-08,4.9240446598887395,-0.3779139240427563,-0.2676254428800318,-0.4488653478097834,91,"Preço do diesel está 14% acima do praticado no mercado internacional, diz Abicom",6
+PETR4,queda,2022-10-24,-9.65039884890941,-0.252627450434698,-0.4020427446095989,-0.4088678899831299,104,"Deflação é maior na classe média do que entre mais pobres, diz Ipea",6
+PETR4,queda,2024-03-08,-9.58054416086247,-0.0515305219253279,-0.2686217554896338,-0.5207463598187863,163,"Petrobras apresenta lucro líquido de R$ 124,6 bilhões em 2023",9
+PETR4,queda,2022-10-31,-8.854756808519559,-0.3162621872185112,-0.3922212409519857,-0.4158854465771081,143,O Brasil que presidente eleito vai herdar em 7 gráficos,4
+PETR4,queda,2022-12-14,-8.26549689461163,-0.4439109773733295,-0.4932623873273395,-0.5156607250743485,73,Lula confirma Mercadante como chefe do BNDES,4
+PETR4,queda,2022-03-07,-7.363639749730461,-0.5152903982149116,-0.4651895601547763,-0.5949955949271541,167,Projetos que reduzem preço de combustíveis estão prontos para votação,8
+PETR4,queda,2022-11-22,-7.0386887143470895,-0.3419393593106757,-0.4457592718480598,-0.5302455753249966,63,Governo mantém mistura de biodiesel ao diesel em 10% até 31 março de 2023,4
+PETR4,queda,2023-10-23,-6.83324450990891,-0.5051586020826584,-0.3602413868164302,-0.3269148447837394,142,Preço da gasolina diminui e do diesel aumenta para distribuidoras,15
+PETR4,queda,2023-01-02,-6.6663297387359695,-0.2285941059336714,-0.3211779735595135,-0.5458975057782871,404,"Lula prorroga desoneração de combustíveis, mas preço na bomba já sobe em janeiro",6
+PETR4,queda,2022-09-23,-6.466346299511359,-0.5242948997377729,-0.5521657557067711,-0.4599319360273726,82,PGR defende arquivar pedido para investigar se Bolsonaro interferiu na Petrobras,8
+PETR4,queda,2025-04-10,-6.41781568739288,-0.5034207689554192,-0.3378493394225071,-0.5667214440181851,39,"Defasagem do preço da gasolina está em 5%, diz Abi...",1
+VALE3,alta,2022-11-11,9.89009975719689,,,,0,,0
+VALE3,alta,2022-03-02,7.6836725326558595,0.65125726003732,,-0.5950464308261871,2,"Vale (VALE3) anuncia dividendos no total de R$ 17, 93 bi; confira o valor por ação",1
+VALE3,alta,2022-09-09,7.52259684357139,,,-0.3479706801474094,1,Ações Vale (VALE3): saiba qual o preço hoje (08/09),1
+VALE3,alta,2022-11-04,7.320341327543869,,0.1391360824927687,,4,66 ações recomendadas para investir em novembro; VALE3 e B3SA3 estão na lista,1
+VALE3,alta,2022-08-23,6.21390838037511,,,,1,Ações Vale (VALE3): saiba qual o preço hoje (22/08),1
+VALE3,alta,2024-09-26,5.832177679940069,-0.2512319998017379,-0.4584535476751625,-0.2674578055739403,4,Trem da Vale pega fogo em MG; oito vagões são atingidos,1
+VALE3,alta,2023-09-01,5.689359173033011,-0.6754997810348868,0.2224991265684366,0.0622828916779586,4,"Agenda de dividendos de setembro: VALE3, PETR4, EGIE3 e FESA4 pagam nesse mês; veja lista",1
+VALE3,alta,2022-01-07,5.657038854758531,,,-0.7504479823013147,2,"A duras penas, Ibovespa tem primeira alta do ano, com ajuda da Vale, bancos e recuo nos juros futuros",1
+VALE3,alta,2022-02-01,5.34488491848802,,-0.8435884397476912,-0.5392340694864591,4,Verba de acordo da Vale para Romaria de mais de R$ 200 mil é bloqueada pela Justiça após Prefeitura não prestar contas,1
+VALE3,alta,2024-04-08,5.31588815102893,-0.8951336313039064,-0.4824673429131508,0.1311245810240507,10,MPF recorre para manter processo criminal contra ex-presidente da Vale,3
+VALE3,queda,2022-07-14,-6.89438448108818,,-0.5862037303547064,,3,Desastre da Vale: atingidos são chamados a participar do processo de escolha da entidade que irá gerenciar os projetos populares,1
+VALE3,queda,2026-04-29,-6.04469417655088,,0.2162206191569566,,6,"Vale (VALE3) registra lucro líquido de US$ 1,89 bilhão no 1T26, alta anual de 36%",1
+VALE3,queda,2022-04-22,-5.97105180854672,-0.9013185419142248,,,2,Instituto da Vale cria solução inédita contra gases de efeito estufa,1
+VALE3,queda,2025-04-08,-5.6311197085218,,,,1,"Petrobras (PETR4) e Vale (VALE3): ações estão baratas após ""sell-off"" com tarifaço?",1
+VALE3,queda,2022-03-14,-5.51123569934402,,,,2,ConJur - Ex-funcionário da Vale trava disputa bilionária por invenção,1
+VALE3,queda,2022-06-17,-5.35708133873485,,,,2,Inscrições para programa Jovem Aprendiz da Vale terminam na segunda-feira,1
+VALE3,queda,2022-10-28,-5.00250174220256,,-0.2646397731732577,-0.6033489021162192,8,Vale (VALE3): ação fecha o pregão em queda – Últimas notícias – Estadão E-Investidor – As principais notícias do mercado financeiro,1
+VALE3,queda,2023-02-02,-4.73250421373014,,,,2,Operações da Vale de minério são impactadas com chuvas sazonais,1
+VALE3,queda,2024-11-08,-4.71945009116171,,,,1,Ibovespa recua com Vale (VALE3) e grandes bancos; Petrobras (PETR4) sobe após balanço,1
+VALE3,queda,2026-07-08,-4.7020129407151,-0.7343358285725117,,-0.894380459561944,2,Ações da Vale (VALE3) tombam mais de 4% e pressionam desempenho do Ibovespa,1
+ITUB4,alta,2023-02-08,7.944634646125889,,-0.1746514799445867,0.0730172866024077,25,"Caso Americanas foi uma fraude, diz presidente do Itaú",5
+ITUB4,alta,2022-10-03,5.9113233335321596,-0.7283856242895126,,,2,Eleições em Itauçu (GO): Veja como foi a votação no 1º turno,1
+ITUB4,alta,2022-02-11,5.74029681940445,-0.2099684786051511,0.3622574066743255,,20,"Itaú Unibanco reforça quadro em 3,1 mil colaboradores e fecha 2021 com 99,6 mil",6
+ITUB4,alta,2025-05-09,5.26657033735523,,0.4516346836462617,0.1978312646970152,16,Lucro do Itaú sobe 14% e inadimplência atinge meno...,1
+ITUB4,alta,2022-03-09,4.85707851644687,,-0.0508223217912018,,4,Player's Bank é o novo banco digital do Itaú voltado para gamers. Confira!,1
+ITUB4,alta,2026-03-31,4.42010243947469,,,0.2895781161884467,0,,0
+ITUB4,alta,2025-01-06,4.39560804860852,-0.5306610386404726,-0.0926498007029295,0.1996223367750644,4,Quando o aplicativo do Itaú vai voltar a funcionar?,1
+ITUB4,alta,2026-01-21,4.29039211700415,0.3616519732666867,0.0074537523090839,,5,BRB negocia venda de carteira de quase R$ 1 bilhão para Itaú e Bradesco após prejuízo com Master,1
+ITUB4,alta,2022-06-20,4.25775952117879,,0.0734735069175561,0.1063469958802064,3,Modalidade de aluguel de carros elétricos do Itaú pode chegar até 2023,1
+ITUB4,alta,2025-01-15,4.24787382506355,,0.2666835424800713,,3,Itaú registra recorde de crédito digital para pequ...,1
+ITUB4,queda,2022-11-09,-4.92131284450636,,,,0,,0
+ITUB4,queda,2025-12-05,-4.73349504675482,-0.2519423374906182,0.0183292782555023,-0.1044084024615585,3,Itaú ultrapassa a Petrobras e se torna a empresa mais valiosa da bolsa brasileira,1
+ITUB4,queda,2022-10-24,-4.64591651460516,,0.2355480125794808,,6,Cade aprova compra de ações da Monte Pascoal pelo Itaú Unibanco,2
+ITUB4,queda,2022-02-09,-4.06590785968192,,-0.5650479073325793,-0.2099684786051511,3,"Na guerra pelo investidor milionário, Itaú abocanha um terço das grandes fortunas | Capital",1
+ITUB4,queda,2023-05-02,-3.94657867985717,,,,2,Itaú vai à Justiça e questiona venda dos cabos de rede da Oi como sucata | Lauro Jardim,1
+ITUB4,queda,2022-12-13,-3.8490940070912605,0.1635179452598095,,,2,Ações Itaú Unibanco (ITUB4): saiba qual o preço hoje (12/12),1
+ITUB4,queda,2026-02-23,-3.6826953862168903,-0.5476556085050106,0.1544646235803763,,3,"Comércio de SP tem alta de quase 10% no Carnaval, diz Itaú",1
+ITUB4,queda,2024-11-28,-3.6651386790951297,,,-0.1487593197574218,2,"íon, do Itaú, supera R$ 33 bilhões sob gestão no Paraná",1
+ITUB4,queda,2022-11-25,-3.59006291854234,,,,1,Ações Itaú Unibanco (ITUB4): saiba qual o preço hoje (24/11),1
+ITUB4,queda,2026-08-11,-3.57630035222331,,0.6373339239507914,,4,"Itaúsa (ITSA4) lucra R$ 4,3 bilhões no 2º trimestre, alta de 7%, puxada pelo Itaú (ITUB4)",1
+BTC,alta,2022-02-28,13.57642573033216,0.0859902790832248,-0.0418718225117047,0.1582679462688112,77,"Russia-Ukraine war: Bitcoin, cryptocurrencies unlikely to be used to evade sanctions",4
+BTC,alta,2026-02-06,11.8003181433477,-0.5034584601437534,-0.339947836676717,-0.2558672038771744,392,Bitcoin falls 9% and Asian shares slip after Wall Street is hit by tech stock losses,15
+BTC,alta,2024-08-08,11.461585743295789,0.0211788827839952,0.0586030105956726,0.1972226709984834,135,"Cryptocurrencies resume their rebound, bitcoin retakes $59,000",7
+BTC,alta,2022-02-04,11.06268834574471,-0.0226364018890308,0.2291447138931188,0.211912199414225,99,Why are people calling Bitcoin a religion?,4
+BTC,alta,2022-11-10,10.20374090112842,-0.5078186861302872,-0.2973270726325954,-0.3187982521485537,145,Evercore's Emanuel Warns Bitcoin Plunge May Take Stocks to Lows,3
+BTC,alta,2022-09-09,10.08600976678907,0.1453442748986765,0.1639657759502449,0.13734028635857,92,"Bitcoin leaps over $20,000 as U.S. dollar sags",6
+BTC,alta,2023-10-23,9.81234055291609,0.1913081371123353,0.2965304317142538,0.2141729079864459,162,"Bitcoin hits three-month high, buoying crypto stocks",4
+BTC,alta,2024-11-11,9.73401431249626,0.3896281702474244,0.394500230265981,0.3165349941392625,401,"Trump rally sees Bitcoin jump to new record above 81,000 dollars",53
+BTC,alta,2024-03-20,9.251085296877399,-0.1315628293631667,-0.0923223991700283,0.0946164519362183,340,Ex-takeaway worker with Bitcoin worth more than £2bn convicted,55
+BTC,alta,2025-03-02,9.121501495686509,-0.0838557188681355,0.0720883203964484,0.1066410921164261,76,"Trump announces strategic crypto reserve including bitcoin, Solana, XRP and more",9
+BTC,queda,2022-06-13,-17.40525517766704,-0.431645751531635,-0.6437856358566243,-0.4214231765915438,227,Crypto Market Drops Below $1 Trillion; Bitcoin At Lowest Levels Since 2020,102
+BTC,queda,2022-11-09,-15.488954817014712,-0.3409484328275599,-0.5078186861302872,-0.2973270726325954,88,Bitcoin tumbles as investors panic over FTX failure,8
+BTC,queda,2026-02-05,-15.23344080304475,-0.3078972733772965,-0.5034584601437534,-0.339947836676717,335,"Bitcoin's monthslong slide continues, hits fresh 15-month low of $67k",23
+BTC,queda,2022-05-09,-11.70549632581505,-0.2979377078687927,-0.4962570151565448,-0.3110906915389932,189,"Bitcoin Price Dips, Crypto Market Loses $200B",19
+BTC,queda,2022-01-21,-10.96046829154399,-0.0026220658654782,-0.3892157749512521,-0.4657744210654576,171,Bitcoin tumbles as cryptocurrencies continue their downward slide,11
+BTC,queda,2022-08-19,-10.60266419016861,-0.1147883212726031,-0.4293905789835737,-0.2375696695123154,109,"Ether Is Up 100% Since Its Bottom in June, Massively Outperforming Bitcoin",7
+BTC,queda,2022-11-08,-10.54286468114609,-0.198630829132759,-0.3409484328275599,-0.5078186861302872,107,"This 22-Year-Old Survives Lebanon With a Bitcoin Mining Business That's Been Earning $20,000 a Month",6
+BTC,queda,2022-06-16,-10.211240133010351,-0.3762804967958386,-0.1938028080016374,-0.2444821909256279,100,Bitcoin-boosting Salvadoran leader may have second thoughts,15
+BTC,queda,2022-09-13,-9.7282198923424,0.0349503373168408,-0.077738990014615,-0.1291097516601439,76,How Bitcoin Affects National Currencies,4
+BTC,queda,2025-03-03,-9.0822704829456,0.0720883203964484,0.1066410921164261,-0.1784501009895747,221,Bitcoin up by a fifth after Trump lists reserve tokens,9
+ETH,alta,2025-05-08,19.72000632121607,0.1286988253317152,0.4197913785465061,0.3141331896507021,24,"Bitcoin Taps $98,000, Ethereum, Dogecoin Steady As Fed Chair Jerome Powell Raises Trump Tariff-Induced Concerns: Analyst Says ETH Holding Above 'Crucial Level' And Begins Its 'Bounce Upwards' - Grayscale Bitcoin Mini Trust (BTC) Common units of fractional undivided beneficial interest (ARCA:BTC)",2
+ETH,alta,2024-05-20,17.62382868010669,0.1190204196092155,0.1847241773787472,0.1959534847196098,90,Controversial blockchain firm Prometheum launches long-awaited Ethereum custody,3
+ETH,alta,2022-11-10,16.648780183080163,-0.4524444802240892,-0.0063499335787798,,19,The Crypto Report: Bitcoin and Ethereum tank amid crisis in the crypto markets,2
+ETH,alta,2022-07-18,16.496206658988697,-0.1693660129926034,0.3886248781100699,0.1381414051478108,19,Bitcoin and Ethereum open strong as extreme fear hits a record run,3
+ETH,alta,2026-08-19,16.10984870542504,0.0178693001158535,0.2965151222555765,0.2542524281307123,14,"Interstice, FalconX Link Canton to Ethereum, Solana",1
+ETH,alta,2024-08-08,13.83747254084129,-0.0754398265853524,0.0180594327090227,0.1427549166837707,23,Ethereum  Trading 17.5% Lower  This Week (ETH),2
+ETH,alta,2025-08-22,13.45301555861272,0.1680305320381497,0.2314299694448709,0.2981873378933717,50,Ethereum Traders Eye 'Swing Longs' As ETH Outperforms BTC,2
+ETH,alta,2025-03-02,12.814366644777008,0.0656264985911548,-0.0053635415572084,0.086493963812245,19,"Trump pledges Bitcoin, Ethereum at heart of US crypto reserve",1
+ETH,alta,2022-06-19,12.65251320232271,-0.4627582620596513,-0.5501829301938415,0.0936630229116417,8,"Ethereum creator Vitalik and his father, Dima Buterin, on this 'morally clarifying moment' and why there's more to crypto than money",2
+ETH,alta,2022-07-27,12.64994210292679,-0.1205581496935337,0.0827498111252983,0.2001916934386827,15,The Crypto Report: Bitcoin and Ethereum see a slight recovery but crypto markets stay below US$1tln,2
+ETH,queda,2022-11-09,-19.184414986642732,-0.1684796365443617,-0.4524444802240892,-0.0063499335787798,11,Bitcoin and Ethereum spooked as war between FTX and Binance ends in bitter marriage,3
+ETH,queda,2022-06-13,-18.21259210514069,-0.5821966550623378,-0.3673157230950892,-0.3179446428289844,26,"Bitcoin, Ethereum crash to record low amid crypto winter",4
+ETH,queda,2022-11-08,-16.28692796958825,-0.0389105441048741,-0.1684796365443617,-0.4524444802240892,18,Are Bitcoin and Ethereum gearing up for another bout of crypto contagion?,3
+ETH,queda,2026-02-05,-16.26810863573628,-0.1544460731403281,-0.1709512654148663,-0.1886896663927473,48,"Bitcoin, Ethereum, XRP, Dogecoin Deepen Losses, While Gold, Silver Hold Steady: Analyst Says Crypto Momentum 'Deteriorating Faster' - Grayscale Bitcoin Mini Trust (BTC) (ARCA:BTC)",2
+ETH,queda,2025-03-03,-16.07305919811375,-0.0053635415572084,0.086493963812245,-0.141174388510224,32,"Bitcoin, Ethereum, Dogecoin Rally On Trump's Strategic Crypto Reserve Announcement: Analyst Says BTC's New ATH Possible This Month - Grayscale Bitcoin Mini Trust (BTC) Common units of fractional undivided beneficial interest (ARCA:BTC)",2
+ETH,queda,2022-01-21,-15.978661233704642,0.1094366563484072,-0.2881148455574387,-0.03978264828523,31,"Crypto Price Crash: Bitcoin, Ethereum, BNB, Solana, Cardano And XRP Suddenly In Freefall",2
+ETH,queda,2022-06-16,-14.408205645624289,-0.3359128193696961,-0.2386104302584297,-0.6002343938582473,18,TECHFUND Has Successfully Completed an Audit for Tokyo-Native Ethereum Blockchain Game My Crypto Heroes,2
+ETH,queda,2025-04-06,-13.57478212835792,0.0215209357440471,-0.0117857662368227,-0.2569390922518713,11,Has Ethereum hit bottom? – What THIS metric says about ETH's future,1
+ETH,queda,2022-08-19,-13.54790025497318,-0.1851731937910829,-0.1475198090521861,-0.2576126694021856,23,Bitcoin and Ethereum finish the week on a lull as meme coins go bullish,4
+ETH,queda,2025-10-10,-12.83114083795924,0.2373064757058663,-0.1272493874753958,-0.2627070744832356,28,"Bitcoin, Ethereum, Dogecoin, XRP Fall Amid Government Shutdown Uncertainty: Analytics Firm Says BTC Needs To Hold This Level In Short Term - Grayscale Bitcoin Mini Trust (BTC) Common units of fractional undivided beneficial interest (ARCA:BTC)",2

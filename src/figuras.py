@@ -69,4 +69,23 @@ for ax, ativo in zip(eixos, ATIVOS):
 eixos[0].set_ylabel("réplicas")
 fig.savefig(GRAFICOS_DIR / "placebo_primaria.pdf")
 plt.close(fig)
+
+# --- sentimento em torno dos maiores movimentos de preco (maiores_movimentos.py) ---
+pf = pd.read_csv(RESULTS_DIR / "maiores_movimentos_perfil.csv")
+fig, eixos = plt.subplots(1, 3, figsize=(7.0, 2.1), sharey=True, constrained_layout=True)
+for ax, ativo in zip(eixos, ATIVOS):
+    ax.axhline(0, color=CINZA, lw=0.6)
+    ax.axvline(0, color=GRADE, lw=4, zorder=0)
+    for sentido, estilo in (("alta", dict(marker="^", mfc="white", mec=CINZA, color=CINZA, label="20 maiores altas")),
+                            ("queda", dict(marker="o", color=TINTA, label="20 maiores quedas"))):
+        d = pf[(pf["ativo"] == ativo) & (pf["sentido"] == sentido)]
+        ax.errorbar(d["k"], d["z_medio"], yerr=d["ic95"], ms=4, lw=1, capsize=1.5, **estilo)
+    ax.set_title(ativo)
+    ax.set_xlabel("dias em relação ao movimento")
+    ax.xaxis.set_major_formatter(virgula)
+    ax.yaxis.set_major_formatter(virgula)
+eixos[0].set_ylabel("$S^{prob}$ padronizado")
+eixos[0].legend(loc="lower left", handletextpad=0.3, borderaxespad=0.2)
+fig.savefig(GRAFICOS_DIR / "maiores_movimentos.pdf")
+plt.close(fig)
 print("figuras em", GRAFICOS_DIR)
