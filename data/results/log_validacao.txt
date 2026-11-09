@@ -1,0 +1,62 @@
+anotadas por anotador: {'anotador_1_principal': 150, 'anotador_2': 149, 'anotador_3': 0}
+
+== concordancia entre humanos (n=149 itens com >= 2 anotacoes)
+  kappa anotador_1_principal x anotador_2: 0.428 (n=149)
+  alfa de Krippendorff (todos): 0.421
+
+== 'na' (nao e sobre o ativo) — precisao da selecao de documentos
+ativo
+BTC       2% de 45
+ETH       0% de 30
+ITUB4    30% de 20
+PETR4    19% de 36
+VALE3     0% de 19
+em_titulo False True 
+ativo                
+BTC         NaN    2%
+ETH         NaN    0%
+ITUB4      100%   26%
+PETR4       32%    0%
+VALE3       NaN    0%
+
+== modelo x gabarito humano — EN (n=74)  kappa = 0.309
+              precision    recall  f1-score   support
+
+         neg      0.583     0.824     0.683        17
+         neu      0.280     0.438     0.341        16
+         pos      0.760     0.463     0.576        41
+
+    accuracy                          0.541        74
+   macro avg      0.541     0.575     0.533        74
+weighted avg      0.616     0.541     0.550        74
+
+       m_neg  m_neu  m_pos
+h_neg     14      2      1
+h_neu      4      7      5
+h_pos      6     16     19
+
+== modelo x gabarito humano — PT (n=62)  kappa = 0.604
+              precision    recall  f1-score   support
+
+         neg      0.474     1.000     0.643         9
+         neu      0.737     0.667     0.700        21
+         pos      0.958     0.719     0.821        32
+
+    accuracy                          0.742        62
+   macro avg      0.723     0.795     0.721        62
+weighted avg      0.813     0.742     0.754        62
+
+       m_neg  m_neu  m_pos
+h_neg      9      0      0
+h_neu      6     14      1
+h_pos      4      5     23
+
+ idioma                        comparacao  n  kappa  acuracia  f1_macro  precisao_neg  recall_neg
+    EN                 modelo x gabarito 74  0.309     0.541     0.533         0.583       0.824
+    EN     modelo x anotador_1_principal 74  0.309     0.541       NaN           NaN         NaN
+    EN               modelo x anotador_2 73  0.117     0.411       NaN           NaN         NaN
+    EN anotador_1_principal x anotador_2 73  0.310     0.534       NaN           NaN         NaN
+    PT                 modelo x gabarito 62  0.604     0.742     0.721         0.474       1.000
+    PT     modelo x anotador_1_principal 62  0.604     0.742       NaN           NaN         NaN
+    PT               modelo x anotador_2 60  0.671     0.783       NaN           NaN         NaN
+    PT anotador_1_principal x anotador_2 60  0.658     0.783       NaN           NaN         NaN

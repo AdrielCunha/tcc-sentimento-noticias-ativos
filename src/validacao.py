@@ -248,12 +248,35 @@ def avaliar():
     print(g.groupby(["ativo", "em_titulo"])["humano"].apply(lambda s: f"{np.mean(s == 'na'):.0%}").unstack().to_string())
     v = g[g["humano"] != "na"].assign(idioma=lambda d: d["ativo"].map(
         lambda a: "PT" if TODOS_ATIVOS[a]["tipo"] == "acao" else "EN"))
+    metricas = []
     for idioma, d in v.groupby("idioma"):
         print(f"\n== modelo x gabarito humano — {idioma} (n={len(d)})  "
               f"kappa = {cohen_kappa_score(d['humano'], d['modelo']):.3f}")
         print(classification_report(d["humano"], d["modelo"], digits=3, zero_division=0))
         print(pd.DataFrame(confusion_matrix(d["humano"], d["modelo"], labels=["neg", "neu", "pos"]),
                            index=["h_neg", "h_neu", "h_pos"], columns=["m_neg", "m_neu", "m_pos"]))
+        rep = classification_report(d["humano"], d["modelo"], output_dict=True, zero_division=0)
+        metricas.append({"idioma": idioma, "comparacao": "modelo x gabarito", "n": len(d),
+                         "kappa": cohen_kappa_score(d["humano"], d["modelo"]), "acuracia": rep["accuracy"],
+                         "f1_macro": rep["macro avg"]["f1-score"], "precisao_neg": rep["neg"]["precision"],
+                         "recall_neg": rep["neg"]["recall"]})
+        # o gabarito, com 2 anotadores, e o principal sempre que discordam: compara tambem com cada um e entre eles
+        t = tab.loc[d["id"].values]
+        for nome in [c for c in tab.columns if t[c].notna().any()]:
+            par = pd.DataFrame({"h": t[nome].values, "m": d["modelo"].values}).dropna()
+            par = par[par["h"] != "na"]
+            metricas.append({"idioma": idioma, "comparacao": f"modelo x {nome}", "n": len(par),
+                             "kappa": cohen_kappa_score(par["h"], par["m"]), "acuracia": (par["h"] == par["m"]).mean()})
+        humanos = t.dropna(axis=1, how="all").dropna()
+        humanos = humanos[(humanos != "na").all(axis=1)]
+        if humanos.shape[1] == 2 and len(humanos):
+            a, b = humanos.columns
+            metricas.append({"idioma": idioma, "comparacao": f"{a} x {b}", "n": len(humanos),
+                             "kappa": cohen_kappa_score(humanos[a], humanos[b]),
+                             "acuracia": (humanos[a] == humanos[b]).mean()})
+    metricas = pd.DataFrame(metricas)
+    print("\n", metricas.round(3).to_string(index=False))
+    metricas.to_csv(RESULTS_DIR / "validacao_metricas.csv", index=False)
     gab.to_csv(RESULTS_DIR / "validacao_gabarito_final.csv", index=False)
 
 
