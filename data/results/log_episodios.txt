@@ -1,0 +1,193 @@
+
+=== PETR4 altas de 5 pregoes
+2022-07-25..2022-07-29  +15.2% (pct 99%) S -0.47/-0.40/-0.40 cob x0.8
+      Ciro Gomes diz que vai administrar preços da Petrobras em eventual governo (7) || Petrobras reduz preço de venda da gasolina para distribuidoras (7) || Justiça suspende efeitos da cassação de Eduardo Cunha (7)
+2022-09-30..2022-10-06  +13.8% (pct 99%) S -0.48/-0.33/-0.46 cob x0.6
+      Lula e Bolsonaro disputarão 2º turno na corrida presidencial (5) || ANP: Na 14ª semana de queda, preço médio gasolina nas bombas cai 1,43% (5) || Lula retomou defesa da regulação da mídia em acenos ao PT mais radical (5)
+2023-06-07..2023-06-14  +13.4% (pct 99%) S -0.42/-0.25/-0.34 cob x0.8
+      Petrobras pagará nesta sexta segunda parcela dos dividendos de 2022 (9) || Unipar faz nova proposta para comprar Braskem (5) || Governador do Rio pede a Lula revisão de Regime de Recuperação Fiscal (5)
+2022-12-19..2022-12-23  +13.0% (pct 99%) S -0.42/-0.37/-0.35 cob x0.7
+      Empresas fecham acordos por propinas na Petrobras e devolverão quase R$ 1 bi (5) || ANP: Litro da gasolina volta a ficar abaixo dos R$ 5 na média dos postos (4) || Tarcísio escolhe ex-assessor de Guedes para chefiar Dese
+2022-11-24..2022-11-30  +12.9% (pct 99%) S -0.51/-0.38/-0.33 cob x0.6
+      Transição vai sugerir a Lula barrar privatizações de Correios, Dataprev e Porto de Santos (4) || STJ restabelece andamento de processo sobre multa de R$ 10,3 bi da J&F (3) || Mourão elogia indicado por Lula para a Defesa
+2022-08-12..2022-08-18  +12.4% (pct 98%) S -0.39/-0.38/-0.36 cob x0.7
+      Guedes sobre privatizações: Foi, de certa forma, uma derrota (6) || Governo Bolsonaro tacha atos na USP como iniciativa da oposição (5) || Petrobras anuncia redução de 4,8% no preço da gasolina nas refinarias (5)
+2022-10-17..2022-10-21  +12.1% (pct 98%) S -0.46/-0.40/-0.45 cob x0.7
+      Preço da gasolina nos postos volta a subir após 15 semanas (9) || Em meio à alta do petróleo, Petrobras diz que mantém 'preços competitivos' (4) || Petrobras repete que evita repasse imediato das volatilidades externas e
+2022-01-11..2022-01-17  +11.7% (pct 98%) S -0.36/-0.53/-0.47 cob xnan
+      Lira critica governadores sobre preço de combustíveis e cobra solução do Senado (12) || Secretários estaduais decidem encerrar congelamento de ICMS sobre combustíveis (10) || Bolsonaro admite problemas para a reeleição e
+
+=== PETR4 quedas de 5 pregoes
+2022-10-31..2022-11-07  -18.2% (pct 100%) S -0.45/-0.31/-0.40 cob x1.3
+      Ação popular pede bloqueio de dividendos da Petrobras (9) || Petrobras fecha 3º trimestre com lucro líquido de R$ 46 bilhões, alta de 48% (5) || Petrobras reforça ainda não ter tido acesso a representação do MP do TCU (5
+2022-12-08..2022-12-14  -16.6% (pct 99%) S -0.33/-0.49/-0.42 cob x0.7
+      Petrobras reduz preço do gás de cozinha em 9,7% para distribuidoras (7) || Lula confirma Mercadante como chefe do BNDES (4) || Estatais precisam é de controladoria forte, diz Haddad em meio a flexibilização de regra para
+2025-04-02..2025-04-08  -15.3% (pct 99%) S -0.29/-0.35/-0.37 cob x1.0
+      Raoni recebe medalha de Lula e alerta sobre exploração de petróleo (6) || Fiocruz identifica impactos da exploração de petróleo no pré-sal (4) || Contas públicas têm déficit de R$ 19 bilhões em fevereiro (4)
+2024-05-13..2024-05-17  -12.5% (pct 98%) S -0.34/-0.39/-0.40 cob x1.6
+      Governo indica Magda Chambriard para presidência da Petrobras (11) || Lula demite Jean Paul Prates da presidência da Petrobras (10) || Petrobras: lucro líquido no 1º trimestre cai 37,9% para R$ 23,7 bilhões (8)
+2024-03-05..2024-03-11  -11.7% (pct 98%) S -0.28/-0.36/-0.42 cob x1.4
+      Dólar sobe para R$ 4,98 em dia de nervosismo no mercado (9) || Petrobras apresenta lucro líquido de R$ 124,6 bilhões em 2023 (9) || Turma do STF encerra disputa trabalhista bilionária da Petrobras (8)
+2022-03-11..2022-03-17  -11.6% (pct 98%) S -0.54/-0.62/-0.45 cob x3.8
+      GCN.net.br - Notícias de Franca e Região (15) || Bolsonaro critica reajuste da Petrobras e diz que estatal poderia ter esperado (8) || MP no TCU pede investigação de possível interferência de Bolsonaro na Petrobras (8)
+2022-12-27..2023-01-03  -11.0% (pct 97%) S -0.33/-0.39/-0.47 cob x2.0
+      RedeTV! Em rede com você (8) || Lula prorroga desoneração de combustíveis, mas preço na bomba já sobe em janeiro (6) || Bolsa fecha em queda e dólar em alta no primeiro dia útil do governo (5)
+2022-11-16..2022-11-22  -10.4% (pct 96%) S -0.40/-0.48/-0.43 cob x0.7
+      Petrobras reduz preço do gás de cozinha nas refinarias em 5,2% (5) || Petrobras reduz preço do gás de cozinha pago pelas distribuidoras (5) || Governo mantém mistura de biodiesel ao diesel em 10% até 31 março de 2023 (4)
+
+=== VALE3 altas de 5 pregoes
+2022-02-25..2022-03-07  +18.3% (pct 100%) S +0.44/-0.02/+nan cob x1.2
+      Lucro da Vale atinge R$ 121,2 bilhões em 2021, alta de 353% ante 2020 (5) || Comitê de nomeação da Vale indica manutenção do atual Conselho de Administração (3) || Lucro da Vale soma US$5,4 bi no 4º tri com impulso de re
+2022-11-08..2022-11-14  +14.8% (pct 99%) S -0.23/+0.20/-0.38 cob x0.5
+      Entenda por que a Vale (VALE3) é destaque nas carteiras recomendadas – Mercado – Estadão E-Investidor – As principais notícias do mercado financeiro (1) || Capacitação: iniciativa de aceleração de carreira para mulheres 
+2022-09-29..2022-10-05  +11.9% (pct 99%) S +nan/+0.46/-0.37 cob x0.9
+      Conselho da Vale aprovou reorganização das operações de metais básicos no Brasil (3) || Conselho da Vale aprovou reorganização das operações de metais básicos no Brasil - 29/09/2022 (1) || BR-356 em Nova Lima terá mudanç
+2024-09-23..2024-09-27  +10.9% (pct 98%) S -0.38/-0.25/-0.49 cob x1.8
+      Proposta da Vale para outorgas é bem próxima de R$ 20 bi, diz Renan Filho (3) || Proposta da Vale para outorgas é 'bem próxima de R$ 20 bi', diz ministro; governo cobra R$ 25,7 bi (2) || Vale (VALE3) faz atualização sobr
+2022-09-05..2022-09-12  +10.9% (pct 98%) S +nan/-0.35/+nan cob x1.5
+      Ibovespa fecha em forte alta com Vale (VALE3) disparando e semana termina em alta (1) || Brumadinho: Maestro João Carlos Martins se apresenta em homenagem às vítimas de tragédia da Vale (1) || Protesto de indígenas bloqu
+2022-02-01..2022-02-07  +10.8% (pct 98%) S -0.88/-0.64/-0.66 cob xnan
+      TRT julga recurso da Vale contra indenização a 131 trabalhadores de Brumadinho (9) || Aqui Acontece - Desastre da Vale: acordo judicial de reparação completa um ano nesta sexta-feira (4) (1) || WSJ repercute consequência
+2023-08-28..2023-09-01  +10.4% (pct 97%) S -0.16/-0.37/+0.03 cob x1.7
+      Presidente da Vale sobre taxação de bens primários: 'Vai na contramão do espírito da reforma' (3) || Demanda da China por aço é declinante, mas menos do que alguns dados mostram, diz VP da Vale (3) || Presidente da Vale 
+2023-10-26..2023-11-01   +9.5% (pct 97%) S -0.31/-0.01/-0.24 cob x1.8
+      Lucro líquido da Vale recua 36% no terceiro trimestre para US$ 2,84 bilhões (2) || Lucro líquido da Vale cai 36% no 3º trimestre (2) || Lucro líquido da Vale recua 36% no 3º tri para US$2,84 bi (2)
+
+=== VALE3 quedas de 5 pregoes
+2022-04-18..2022-04-25  -15.2% (pct 99%) S +nan/-0.69/-0.46 cob x1.2
+      Produção de minério de ferro da Vale cai 6% no 1º trimestre (8) || Produção de minério de ferro da Vale cai 6% no 1º tri; vendas recuam 9,6% ante 2021 (3) || Produção de minério de ferro da Vale cai 6% no 1º trimestre - 
+2025-04-02..2025-04-08  -15.0% (pct 99%) S +nan/+nan/-0.10 cob x0.5
+      Previ mantém indicação de Daniel Stieler e João Fukunaga para assentos no Conselho da Vale (1) || Petrobras (PETR4) e Vale (VALE3): ações estão baratas após "sell-off" com tarifaço? (1) || Fechamento Ibovespa: Queda de 2
+2022-07-08..2022-07-14  -12.7% (pct 99%) S +nan/-0.59/-0.30 cob x0.9
+      Brumadinho: crescem casos de sofrimento mental entre atingidos pelo desastre da Vale (1) || Desastre da Vale: atingidos são chamados a participar do processo de escolha da entidade que irá gerenciar os projetos populares
+2022-06-17..2022-06-23  -11.8% (pct 98%) S +nan/+nan/+0.06 cob x0.9
+      Inscrições para programa Jovem Aprendiz da Vale terminam na segunda-feira (1) || BHP e Vale (VALE3) rejeitam interesse da CSN (CSNA3) na Samarco e dizem que empresa não está à venda (1) || Vale (VALE3) é eterna compra e 
+2026-03-02..2026-03-06  -11.5% (pct 98%) S +nan/-0.23/-0.42 cob x0.5
+      Prefeitura cancela suspensão de alvará da Vale em Congonhas (2) || MPF pede à Justiça paralisação de trecho da Estrada de Ferro Carajás, da Vale (2) || Justiça mantém auxílio emergencial a atingidos pela tragédia de Brum
+2024-11-08..2024-11-14  -11.2% (pct 98%) S +0.07/-0.38/+nan cob x0.6
+      Ibovespa fecha em queda com Vale (VALE3) e grandes bancos; Petrobras (PETR4) avança (2) || Barragem da Vale em Ouro Preto tem nível de emergência reduzido | Minas Gerais (1) || Caminhão-tanque carregado com 17 mil litros
+2023-04-19..2023-04-26  -11.1% (pct 98%) S +nan/-0.25/-0.44 cob x3.0
+      Produção de minério de ferro da Vale sobe 5,8% no 1º tri, mas vendas recuam (2) || Produção de minério da Vale cresce 5,8% (1) || Ibovespa agora: bolsa cai apesar de recuperação da Vale; mineradora divulga balanço nesta 
+2022-06-08..2022-06-14  -10.3% (pct 97%) S -0.55/-0.90/+nan cob x0.8
+      Identificada mais uma vítima do rompimento da barragem da Vale em Brumadinho (MG) (1) || Identificado corpo de mais uma vítima da tragédia da Vale em Brumadinho (1) || 266ª vítima da barragem da Vale, em Brumadinho, é id
+
+=== ITUB4 altas de 5 pregoes
+2026-01-21..2026-01-27  +12.7% (pct 99%) S +0.40/+0.05/-0.16 cob x1.2
+      Itaú mira média renda com Espaço Uniclass em meio ao acirramento da concorrência (1) || Itaú inaugura espaço físico para clientes Uniclass na Paulista, com serviços além do bancário - 23/01/2026 (1) || Itaú cumpre meta d
+2026-02-05..2026-02-11  +10.1% (pct 99%) S -0.11/-0.08/-0.34 cob x2.6
+      Caso Master terá custo para a sociedade, diz CEO do Itaú (3) || Itaú mantém estratégia conservadora para 2026 diante de juro alto e leve crescimento do desemprego (1) || A resposta do BTG sobre as críticas do CEO do Itaú
+2022-08-04..2022-08-10   +9.9% (pct 99%) S -0.07/+0.18/+0.25 cob x2.3
+      Itaú turbina lucro no 2º tri com crédito e juros, eleva previsões para 2022 (5) || Itaú pisa no freio do crédito, prevê aumento da inadimplência no 2º semestre (4) || Lucro do Itaú atinge R$ 7,68 bilhões no 2º trimestre,
+2024-08-09..2024-08-15   +9.6% (pct 99%) S -0.07/+0.03/-0.23 cob x0.7
+      Itaúsa tem alta de 22% no lucro recorrente do 2º tri apoiada em Itaú (2) || Parceria entre Itaú e TCE-PI aborda desafios e oportunidades na Gestão de RPPS (1) || Justiça manda Itaú indenizar em R$ 250 mil idosa vítima de
+2023-01-05..2023-01-11   +9.1% (pct 99%) S +0.04/+nan/+nan cob x0.6
+      Vale e Itaú são as ações mais recomendadas por analistas para iniciar o ano - Notícia (1) || Boi Aruá, de Chico Liberato, está disponível no Itaú Cultural Play (1) || Compras em atacados em cartões do Itaú crescem 47% em
+2022-03-16..2022-03-22   +8.6% (pct 98%) S -0.00/+nan/+0.09 cob x0.2
+      Justiça condena Itaú a indenizar cliente em R$ 10 mil após sequestro em agência de BH (1) || Diálogos do Sul: Brasil paga gasolina "em dólar" por desmonte da Petrobras, iniciado no golpe à Dilma (1) || Diálogos do Sul: C
+2025-03-12..2025-03-18   +8.6% (pct 98%) S -0.21/+0.05/+0.27 cob x0.6
+      Reunião do Copom: Itaú melhora cenário de juros —... (1) || Advogada explica como casos como o do herdeiro do Itaú afetam as mulheres (1) || Itaú Private capta volume recorde de R$ 42 bi de clientes de alta renda (1)
+2022-01-25..2022-01-31   +8.5% (pct 98%) S +0.17/+0.01/-0.33 cob xnan
+      Itaú é único brasileiro entre 500 marcas globais mais valiosas (7) || Itaú Asset anuncia Thomas Wu como novo economista-chefe (2) || Itaú pode oferecer crédito via Pix e incendiar a disputa no mercado de cartões (1)
+
+=== ITUB4 quedas de 5 pregoes
+2022-11-07..2022-11-11  -12.7% (pct 100%) S +0.13/+0.50/-0.10 cob x0.4
+      O que esperar dos balanços de Itaú, Bradesco e BB após decepção com Santander (1) || Alavancagem da indústria de cana do centro-sul é a menor em 9 anos, diz Itaú BBA (1) || Itaú disponibiliza versão virtual para cartões 
+2022-12-07..2022-12-13  -10.1% (pct 99%) S -0.13/+0.16/+0.60 cob x0.7
+      Regulação tem de crescer com os bancos digitais, diz o CEO do Itaú (3) || iCarros estreia entre produtos nos apps do Itaú (1) || Itaú lança programa de formação em tecnologia para PcD (1)
+2026-08-06..2026-08-12   -9.8% (pct 99%) S -0.05/+0.08/+0.10 cob x1.0
+      Itaú diz que cumpre integralmente critérios do Cade sobre transações com carteiras digitais - 05/08/2026 (1) || Cade mantém preventiva ao Itaú por práticas anticompetitivas no setor de meios de pagamento (1) || Itaú: com
+2026-02-27..2026-03-05   -9.1% (pct 98%) S -0.31/-0.14/+0.20 cob x1.0
+      Itaú Cultural tem programação especial para última semana da Ocupação Grande Othelo (1) || Itaú Cultural estreia peça infantil sobre migração e identidade regional (1) || Justiça condena Itaú e PicPay a indenizar casal d
+2023-02-24..2023-03-02   -9.0% (pct 98%) S -0.16/-0.47/-0.05 cob x1.6
+      Itaú lança unidade de gestão operacional de empresas (3) || Itaú enfrenta instabilidade em processamentos com o Pix (2) || Itaú sofre instabilidade no Pix e usuários reclamam de sumiço de valores (2)
+2022-06-08..2022-06-14   -7.8% (pct 97%) S +0.07/-0.20/-0.02 cob x0.5
+      Brasil deve usar até R$1 tri em recursos para financiar safra 22/23, diz Itaú BBA (2) || Itaú melhora prognóstico para PIB de 2022, mas sobe estimativas para IPCA e alerta sobre fiscal (2) || Aqui Acontece - Itaú deve in
+2025-07-07..2025-07-11   -7.6% (pct 96%) S -0.66/-0.07/-0.63 cob x1.3
+      Protesto no Itaú de grupo ligado a Boulos incomoda governo (2) || Itaú realiza leilão de imóveis — e prevê R$ 85 milhões no bolso (1) || Comércio nacional tem alta de 10,9% em junho, aponta Itaú Unibanco (1)
+2022-04-22..2022-04-28   -7.5% (pct 96%) S +0.07/+0.02/+0.11 cob x0.7
+      Filmes do acervo da Cinemateca ficarão disponíveis no Itaú Cultural Play (3) || Escola Itaú Cultural oferece cursos gratuitos para diversos públicos (3) || A força das cirandas de Lia de Itamaracá é retratada em mostra n
+
+=== BTC altas de 5 pregoes
+2026-08-17..2026-08-21  +22.1% (pct 99%) S -0.09/+0.09/+0.19 cob x1.2
+      Bitcoin, crypto shares climb after Trump pushes Clarity Act (16) || Matador Technologies Amends Convertible Note Facility to Expand At the Market Capacity and Commit a Fixed Share of Proceeds to Bitcoin (10) || Olenox In
+2023-03-13..2023-03-17  +21.3% (pct 99%) S -0.19/+0.10/+0.20 cob x1.5
+      The bitcoin bounce: what comes next? (5) || Cryptoverse: New breed of bitcoin NFTs sell for millions (5) || Bitcoin jumps to highest since June as rally gathers pace (5)
+2024-02-24..2024-02-28  +20.9% (pct 99%) S +0.10/+0.18/+0.22 cob x1.2
+      How Bitcoin is Becoming a Viable Enterprise Tool (87) || Stock market today: Wall Street drifts as bitcoin bounces again (17) || Bitcoin breaks $57,000 as big buyers circle (12)
+2023-01-10..2023-01-14  +19.9% (pct 99%) S -0.04/+0.15/+0.15 cob x1.2
+      Buy Bitcoin and invest in your Retirement (16) || Cryptoverse: Bitcoin digs in for a bumpy new year (7) || Delhi HC grants bail to narcotics case accused who was paid Rs. 6 Lakh in Bitcoin (6)
+2022-02-04..2022-02-08  +17.2% (pct 98%) S -0.05/+0.14/-0.03 cob x1.1
+      Bitcoin billions for Russia if it regulates crypto report (54) || Bitcoin regulation could yield billions annually for Russia report (54) || DOJ arrests New York couple and seizes $3.6 billion in bitcoin related to 2016 
+2024-11-09..2024-11-13  +16.8% (pct 98%) S +0.25/+0.31/+0.14 cob x2.2
+      Bitcoin has topped $87,000 for a new record high. What to know about crypto's post-election rally (108) || Trump rally sees Bitcoin jump to new record above 81,000 dollars (53) || Asian stocks struggle as China support p
+2023-10-20..2023-10-24  +16.6% (pct 98%) S +0.10/+0.24/+0.17 cob x1.2
+      CGMD Miner: Paving Ways For Newer Trends in Bitcoin Mining (13) || Bitcoin soars to near 18-month high as ETF speculation mounts (12) || Bitcoin crosses $34,000 to the highest since May 2022 on ETF hopes (11)
+2023-12-01..2023-12-05  +15.6% (pct 97%) S +0.16/+0.28/+0.15 cob x1.5
+      Bitcoin has surpassed $41,000 for the first time since April 2022. What's behind the price surge? (45) || Gold and bitcoin spearhead a rebellion against the dollar (21) || Bitcoin soars past $40,000 on optimism for US tr
+
+=== BTC quedas de 5 pregoes
+2022-06-12..2022-06-16  -33.0% (pct 100%) S -0.06/-0.41/-0.25 cob x1.8
+      Crypto Market Drops Below $1 Trillion; Bitcoin At Lowest Levels Since 2020 (105) || Bitcoin plunges as major crypto lender halts operations (94) || Bitcoin-boosting Salvadoran leader may have second thoughts (15)
+2022-11-05..2022-11-09  -28.6% (pct 100%) S -0.03/-0.20/-0.25 cob x1.1
+      Feds Seize $3.36 Billion Of Bitcoin Stolen From Illegal Dark Web Market (72) || Feds Seizes $3.36 Billion Of Bitcoin Stolen From Illegal Dark Web Market (30) || Buy Bitcoin and invest in your Retirement (27)
+2022-05-05..2022-05-09  -27.0% (pct 99%) S -0.10/-0.27/-0.27 cob x1.0
+      Bitcoin Price Dips, Crypto Market Loses $200B (19) || How Portugal became Europe's accidental 'bitcoin heaven' (15) || C.Africa's leap into bitcoin leaves its people bemused (11)
+2026-02-01..2026-02-05  -22.6% (pct 99%) S -0.11/-0.31/-0.21 cob x1.5
+      Bitcoin's monthslong slide continues, hits fresh 15-month low of $67k (23) || Bitcoin plunges up to 8% and South Korea's Kospi sinks nearly 4% in the latest tech-led sell-off (19) || Bitcoin's monthslong slide continues,
+2026-06-01..2026-06-05  -18.9% (pct 99%) S -0.13/-0.30/-0.22 cob x1.5
+      Bitcoin Drops Below $70K After Strategy Sells Tokens (88) || A $245 million Bitcoin heist and a botched kidnapping lead to arrest of crypto 'Godfather' (12) || Sphere 3D and Cathedra Bitcoin Announce Closing of Business 
+2022-01-18..2022-01-22  -18.7% (pct 98%) S +0.04/-0.19/-0.21 cob xnan
+      Bitcoin pyramid schemes wreak havoc on Brazil's 'New Egypt' (73) || Bitcoin drops 50% of its value (45) || Nigel Green: The Fed's Failure on Inflation is Bullish for Bitcoin (15)
+2024-08-01..2024-08-05  -18.0% (pct 98%) S +0.11/-0.19/+0.10 cob x0.7
+      Bitcoin, ether hit multi-month lows as recession worries take hold (6) || Crypto selloff wipes out $270 billion in value as bitcoin, ether plunge (6) || 3 Reasons Bitcoin Could Bounce Back in the Second Half of 2024 (5)
+2022-02-17..2022-02-21  -17.0% (pct 98%) S +0.03/-0.15/-0.04 cob x0.7
+      Next Bitcoin Bull Run Won't Happen Until End 2024, Says Top Crypto Exchange Co-Founder (7) || Qatar - Bitcoin runs into Russian rules and regiments (6) || Man, 23, took own life after break-up and losing money on Bitcoin
+
+=== ETH altas de 5 pregoes
+2025-05-06..2025-05-10  +35.0% (pct 99%) S +0.09/+0.27/+0.35 cob x1.3
+      Ethereum, Dogecoin And Other Altcoins May Erase '4 Years Suffering' In Just Months, Says Michael Van De Poppe Amid Historic Bullish Divergence - Grayscale Bitcoin Mini Trust (BTC) Common units of fractional undivided ben
+2022-07-14..2022-07-18  +34.9% (pct 99%) S +0.09/+0.03/+0.14 cob x1.0
+      Bitcoin and Ethereum reverse losing streak as Celsius Network files for bankruptcy (3) || Bitcoin and Ethereum open strong as extreme fear hits a record run (3) || Why Bitcoin, Ethereum, and Polygon Jumped Today (2)
+2026-08-17..2026-08-21  +29.4% (pct 99%) S +0.08/+0.19/+0.19 cob x0.9
+      Ethereum Explodes Higher, Posting a Stunning 20%+ Rally (1) || Trump Sparks Crypto Acceleration as Treasury Buybacks Add Fuel to Bitcoin and Ethereum (1) || How Modern Crypto Trading Is Changing Ethereum Price Movements 
+2024-11-06..2024-11-10  +27.6% (pct 99%) S +0.19/+0.33/+0.32 cob x1.0
+      Should You Forget Bitcoin and Buy Ethereum Instead? (4) || M2i Global, Inc. Announces Strategic Initiative for Blockchain Technology and Plans to Form a Newco "Ethereum Reserve" (3) || Bitcoin To $200,000, Ethereum To $1
+2024-05-17..2024-05-21  +25.2% (pct 98%) S -0.05/+0.14/+0.18 cob x1.6
+      Controversial blockchain firm Prometheum launches long-awaited Ethereum custody (3) || SEC hints at last-second approval of Ethereum ETFs, but 'no issuer is ready' (3) || FxWirePro- Ethereum Daily Outlook (3)
+2022-10-22..2022-10-26  +18.7% (pct 96%) S +0.02/+0.30/+0.01 cob x0.4
+      Ethereum outpaces Bitcoin, crypto markets push higher as week gets underway (3) || Bitcoin and Ethereum continue to trade sideways, Ripple (XRP) extends losses (3) || Why Bitcoin, Ethereum, and Dogecoin Are Rising Today 
+2025-07-16..2025-07-20  +18.0% (pct 95%) S +0.42/+0.36/+0.18 cob x2.4
+      Trump Plans Executive Order To Add Crypto To 401(k) Menus—$8.7 Trillion Retirement Market Poised For Bitcoin, Ethereum And Takeover Funds: Report (3) || Bitcoin, Ethereum, XRP Lead Crypto Market Cap Rebound Above $4 Tril
+2025-08-09..2025-08-13  +17.1% (pct 95%) S +0.22/+0.29/+0.12 cob x2.1
+      HK-listed IVD Medical Invests HK$149M in Ethereum through HashKey Exchange (5) || Ethereum Wave Analysis - Action Forex (2) || Bitcoin Dips Ahead Of CPI Release; Ethereum, Dogecoin Also Slide: Analyst Calls ETH The 'Fast
+
+=== ETH quedas de 5 pregoes
+2022-11-05..2022-11-09  -40.2% (pct 100%) S +0.07/-0.05/-0.10 cob x0.6
+      Are Bitcoin and Ethereum gearing up for another bout of crypto contagion? (3) || Bitcoin and Ethereum hold strong, Dogecoin enters corrective phase (3) || Bitcoin and Ethereum spooked as war between FTX and Binance ends 
+2022-06-09..2022-06-13  -39.8% (pct 100%) S +0.01/-0.37/-0.39 cob x1.3
+      Ethereum Just Completed a Successful Dress Rehearsal for Its Most Important Upgrade Ever (6) || Bitcoin, Ethereum crash to record low amid crypto winter (4) || Ethereum's Ropsten Testnet is live! Whats's next (2)
+2022-05-08..2022-05-12  -29.5% (pct 99%) S -0.11/-0.23/+0.16 cob x1.1
+      Why Ethereum, Solana, and Cardano All Plunged Today (2) || Crypto Crash: Why Bitcoin, Ethereum, and Dogecoin Are Falling Today (2) || 'Extreme Fear' Crypto Crash Suddenly Wipes $200 Billion From The Price Of Bitcoin, Eth
+2026-02-01..2026-02-05  -29.4% (pct 99%) S +0.03/-0.13/-0.01 cob x1.3
+      Can Ethereum Really Hit $10,000 This Year? The Answer Might Surprise You. (3) || Bitcoin, Ethereum, XRP Slide Further, Dogecoin Flat As Crypto Market Shivers In 'Extreme Fear' — Analyst Sees Hope For 'Short-Term Relief R
+2024-08-01..2024-08-05  -29.0% (pct 99%) S +0.18/-0.12/+0.09 cob x0.5
+      FBI Issues Serious Crypto Warning Amid $300 Billion Bitcoin, Ethereum, Solana, BNB And XRP Price Crash (3) || Bitcoin Down To $64,500, Ethereum ETFs Stutter: Why Did Crypto Not Rally After The FOMC Meeting? (2) || Crypto
+2022-01-18..2022-01-22  -28.9% (pct 99%) S +0.03/-0.07/-0.14 cob xnan
+      Crypto.com hacked, Ethereum, other cryptocurrencies wiped from accounts, regulators missing (3) || Ethereum Tests $3,000 as Diminished Risk Appetite Hits Highfliers (2) || Crypto billionaire Sam Bankman-Fried names 2 pot
+2026-06-02..2026-06-06  -24.4% (pct 98%) S -0.02/-0.18/-0.06 cob x1.1
+      Crypto Crash Today: Why Bitcoin, Ethereum, XRP, and Solana Are All Down Double Digits (2) || iShares Ethereum Trust ETF (NASDAQ:ETHA) Sets New 1-Year Low  – Here's What Happened (2) || Grayscale Ethereum Trust ETF (NYSEA
+2025-02-24..2025-02-28  -23.2% (pct 98%) S +0.02/-0.12/+0.03 cob x1.3
+      Bitcoin, Ethereum, Dogecoin Plunge Deeper On Trump's Tariff Threats: Analyst Hopeful BTC Will Touch $93,500 In Relief Rally - Grayscale Bitcoin Mini Trust (BTC) Common units of fractional undivided beneficial interest (A
+
+=== dias com >= 3 ativos acima do percentil 95 de |r|
+       data n_ativos              ativos
+2022-02-17        3       VALE3,BTC,ETH
+2022-05-09        3       VALE3,BTC,ETH
+2022-05-11        4 VALE3,ITUB4,BTC,ETH
+2022-07-25        3       PETR4,BTC,ETH
+2022-08-19        3       PETR4,BTC,ETH
+2022-11-09        3       ITUB4,BTC,ETH
+2023-04-11        3   PETR4,VALE3,ITUB4
+2023-05-02        3   PETR4,VALE3,ITUB4
+2025-04-09        3       VALE3,BTC,ETH
+2026-06-02        3       VALE3,BTC,ETH

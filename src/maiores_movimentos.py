@@ -6,9 +6,11 @@ Espelho do conjunto B do estudo de eventos: la o evento e escolhido pelo sentime
   2) perfil: S_prob padronizado (z) medio de t-5 a t+5 em torno dos N_PERFIL maiores dias de alta e de queda,
      com IC de 95%, nos ativos com serie diaria. Se o sentimento antecipasse o preco, o desvio apareceria
      ANTES de t = 0.
+  3) eventos conhecidos: so os que uma manchete do PROPRIO corpus, no dia, nomeia (EVENTOS abaixo; a busca que
+     levou a eles esta em episodios.py). O nome do evento nunca vem de fora dos dados.
 
-Saida: data/results/maiores_movimentos.csv, data/results/maiores_movimentos_perfil.csv
-(a figura sai do figuras.py)
+Saida: data/results/maiores_movimentos.csv, data/results/maiores_movimentos_perfil.csv,
+data/results/eventos_conhecidos.csv e as tabelas .tex do artigo (a figura sai do figuras.py)
 
     python src/maiores_movimentos.py
 """
@@ -19,8 +21,15 @@ from config import PROCESSED_DIR, RESULTS_DIR, TODOS_ATIVOS
 from indice import dia_de_mercado
 
 N_TABELA, N_PERFIL, JANELA = 10, 20, 5
+# (ativo, dia, nome, regex que a manchete do dia precisa conter para confirmar o evento)
+EVENTOS = [("PETR4", "2022-10-31", "Eleição de Lula", r"eleito"),
+           ("BTC", "2022-11-09", "Quebra da FTX", r"FTX"),
+           ("BTC", "2024-01-11", "Aprovação dos ETFs de bitcoin", r"bitcoin funds|ETF"),
+           ("PETR4", "2024-05-15", "Demissão do presidente da Petrobras", r"Prates"),
+           ("BTC", "2024-11-06", "Eleição de Trump", r"Trump"),
+           ("PETR4", "2025-04-03", "Tarifas dos EUA", r"[Tt]arifa")]
 
-tabela, perfil = [], []
+tabela, perfil, conhecidos = [], [], []
 for ativo, a in TODOS_ATIVOS.items():
     p = pd.read_csv(PROCESSED_DIR / f"painel_{ativo}.csv", parse_dates=["data"], index_col="data").dropna(subset=["r"])
     m = pd.read_parquet(PROCESSED_DIR / f"sentimento_{ativo}.parquet", columns=["title", "seendate"])
@@ -36,6 +45,16 @@ for ativo, a in TODOS_ATIVOS.items():
                            "S_prob_seguinte": s.iloc[i + 1] if i + 1 < len(s) else np.nan, "N_t": p["N_t"].iloc[i],
                            "manchete_mais_repetida": do_dia.value_counts().index[0] if len(do_dia) else "",
                            "repeticoes": do_dia.value_counts().iloc[0] if len(do_dia) else 0})
+    for _, dia, nome, padrao in [e for e in EVENTOS if e[0] == ativo]:
+        i = p.index.get_loc(pd.Timestamp(dia))
+        citam = m.loc[(m["dia"] == p.index[i]) & m["title"].str.contains(padrao), "title"].value_counts()
+        assert len(citam), f"{ativo} {dia}: nenhuma manchete do dia cita '{padrao}' - evento nao confirmado"
+        conhecidos.append({"ativo": ativo, "data": p.index[i].date(), "evento": nome,
+                           "r_5_antes_%": 100 * p["r"].iloc[i - 5:i].sum(), "r_dia_%": 100 * p["r"].iloc[i],
+                           "r_5_desde_%": 100 * p["r"].iloc[i:i + 5].sum(),
+                           "S_vespera": s.iloc[i - 1], "S_dia": s.iloc[i], "S_seguinte": s.iloc[i + 1],
+                           "cobertura_rel": p["N_t"].iloc[i] / p["N_t"].iloc[i - 90:i].mean(),
+                           "manchete": citam.index[0], "manchetes_que_citam": citam.sum()})
     if s.notna().mean() < 0.8:  # VALE3 e ITUB4: sem serie diaria, so entram na tabela
         continue
     z = ((s - s.mean()) / s.std()).values
@@ -69,6 +88,22 @@ for ativo in ("PETR4", "BTC"):
 cabecalho = [r"\begin{tabular}{@{}llrrrrp{0.5\textwidth}@{}}", r"\toprule",
              r"Ativo & Data & $r$ (\%) & $S_{t-1}$ & $S_t$ & $S_{t+1}$ & Manchete mais repetida \\", r"\midrule"]
 (RESULTS_DIR / "maiores_movimentos_tabela.tex").write_text(
+    "\n".join(cabecalho + linhas + [r"\bottomrule", r"\end{tabular}"]) + "\n", encoding="utf-8")
+
+conhecidos = pd.DataFrame(conhecidos).sort_values("data")
+conhecidos.to_csv(RESULTS_DIR / "eventos_conhecidos.csv", index=False)
+linhas = [f"{l['evento']} & {l['ativo']} & {pd.Timestamp(l['data']):%d/%m/%Y} & {num(l['r_5_antes_%'], 1)} & "
+          f"{num(l['r_dia_%'], 1)} & {num(l['r_5_desde_%'], 1)} & {num(l['S_vespera'], 2)} & {num(l['S_dia'], 2)} & "
+          f"{num(l['S_seguinte'], 2)} & {l['cobertura_rel']:.1f}".replace(".", ",") + r"$\times$ & "
+          + "".join(ESCAPE.get(c, c) for c in l["manchete"]) + r" \\" for _, l in conhecidos.iterrows()]
+cabecalho = [r"\setlength{\tabcolsep}{3pt}",
+             r"\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.11\textwidth}lrrrrrrrr"
+             r">{\raggedright\arraybackslash}p{0.27\textwidth}@{}}", r"\toprule",
+             r"Evento & Ativo & Data & \multicolumn{3}{c}{Retorno (\%)} & \multicolumn{3}{c}{$S^{\mathit{prob}}$}"
+             r" & Cob. & Manchete do dia que cita o evento \\",
+             r"\cmidrule(lr){4-6}\cmidrule(lr){7-9}",
+             r" & & & $[-5,-1]$ & $0$ & $[0,+4]$ & $t-1$ & $t$ & $t+1$ & & \\", r"\midrule"]
+(RESULTS_DIR / "eventos_conhecidos_tabela.tex").write_text(
     "\n".join(cabecalho + linhas + [r"\bottomrule", r"\end{tabular}"]) + "\n", encoding="utf-8")
 
 pd.set_option("display.width", 250, "display.max_colwidth", 90)
