@@ -7,7 +7,8 @@ Regra: todo numero do texto sai de um script. Este junta os que nao pertencem a 
   classes            argmax do FinBERT, S_prob medio, correlacao diaria com o tom do GDELT e com o indice so-titulo
   correlacao_ativos  log-retornos diarios entre ativos e contra o IBOV
   cvm                fatos relevantes e dias de evento por ativo; R2 medio do market model no conjunto A
-  sanidade           frases de teste passadas pelos dois modelos
+  portais            documentos das acoes vindos de portais financeiros (o plano previa raspa-los a parte)
+  sanidade           frases de teste passadas pelos dois modelos (pulada se o torch nao carregar)
 
 Saida: data/results/descritivas_*.csv
 
@@ -17,7 +18,8 @@ import numpy as np
 import pandas as pd
 
 from config import PERIODO_FIM, PERIODO_INICIO, PROCESSED_DIR, RAW_DIR, RESULTS_DIR, TODOS_ATIVOS
-from sentimento import classificar, modelo_de
+
+PORTAIS = {"InfoMoney": "infomoney.com.br", "Valor Econômico": "valor.globo.com", "Estadão": "estadao.com.br"}
 
 dias_periodo = pd.date_range(PERIODO_INICIO, PERIODO_FIM, freq="D")
 cobertura, anual, classes = [], [], []
@@ -54,13 +56,25 @@ cvm_res = pd.DataFrame({"fatos": cvm.groupby("ativo").size(), "dias_de_evento": 
                         "eventos_sem_sobreposicao": eventos[eventos["conjunto"] == "A_CVM"].groupby("ativo").size(),
                         "R2_market_model_medio": eventos[eventos["conjunto"] == "A_CVM"].groupby("ativo")["r2"].mean()})
 
+urls = pd.concat([pd.read_parquet(PROCESSED_DIR / f"sentimento_{a}.parquet", columns=["url"])
+                  for a, c in TODOS_ATIVOS.items() if c["tipo"] == "acao"])["url"]
+portais = pd.DataFrame({"portal": list(PORTAIS), "documentos": [int(urls.str.contains(d, regex=False).sum())
+                                                                 for d in PORTAIS.values()],
+                        "total_acoes": len(urls)})
+
 FRASES = {"BTC": ["Bitcoin crashes"]}  # exemplo citado na Metodologia (FinBERT em ingles)
-sanidade = pd.concat([classificar(f, modelo_de(a)).assign(ativo=a, frase=f) for a, f in FRASES.items()])
+try:
+    from sentimento import classificar, modelo_de  # carrega o torch
+    sanidade = pd.concat([classificar(f, modelo_de(a)).assign(ativo=a, frase=f) for a, f in FRASES.items()])
+except OSError as e:  # ex.: Windows bloqueando a DLL do torch; mantem o CSV da rodada anterior
+    print("sanidade pulada (torch nao carregou):", e)
+    sanidade = None
 
 RESULTS_DIR.mkdir(parents=True, exist_ok=True)
 for nome, df in {"cobertura": cobertura, "cobertura_anual": pd.DataFrame(anual), "classes": pd.DataFrame(classes),
-                 "correlacao_ativos": corr, "cvm": cvm_res, "sanidade": sanidade}.items():
-    df.to_csv(RESULTS_DIR / f"descritivas_{nome}.csv", index=nome in ("correlacao_ativos", "cvm"))
+                 "correlacao_ativos": corr, "cvm": cvm_res, "portais": portais, "sanidade": sanidade}.items():
+    if df is not None:
+        df.to_csv(RESULTS_DIR / f"descritivas_{nome}.csv", index=nome in ("correlacao_ativos", "cvm"))
 
 pd.set_option("display.width", 220)
 print(cobertura.round(3).to_string(index=False))
@@ -68,4 +82,6 @@ print("\n", pd.DataFrame(anual).pivot(index="ano", columns="ativo", values="medi
 print("\n", pd.DataFrame(classes).round(3).to_string(index=False))
 print("\n", corr.round(3).to_string())
 print("\n", cvm_res.round(3).to_string(), "\n total de fatos:", len(cvm))
-print("\n", sanidade.round(3).to_string(index=False))
+print("\n", portais.to_string(index=False))
+if sanidade is not None:
+    print("\n", sanidade.round(3).to_string(index=False))
