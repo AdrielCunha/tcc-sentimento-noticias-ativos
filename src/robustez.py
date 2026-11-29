@@ -108,11 +108,39 @@ def corte(ativo="PETR4"):
     return pd.DataFrame(linhas)
 
 
+def variante_titulo(ativo):
+    """C) Indice so com as manchetes que citam o ativo no titulo: primaria, r -> S e CCF pre-branqueada."""
+    p = pd.read_csv(PROCESSED_DIR / f"painel_{ativo}.csv", parse_dates=["data"], index_col="data")
+    p = p.dropna(subset=["r"])
+    lacuna = p["S_prob_titulo"].isna().mean()
+    d = pd.DataFrame({"S": p["S_prob_titulo"].interpolate(limit_direction="both"), "r": p["r"],
+                      "S_original": p["S_prob"].interpolate(limit_direction="both")}).dropna()
+    s, r = d["S"].values, d["r"].values
+    n = len(s)
+    F1 = granger_F(r, s, 1)
+    nulos = np.array([granger_F(r, np.roll(s, rng.integers(30, n - 30)), 1) for _ in range(N_PERMUTACOES)])
+    bic = max(1, VAR(d[["S", "r"]].values).select_order(10).bic)
+    F_rs, p_rs, lb = granger_var(d[["S", "r"]], bic)
+    a, b, _ = prebranquear(s, r)
+    c = ccf(a, b, 1)
+    rs = direcao_r_para_s(p.assign(S_prob=p["S_prob_titulo"].interpolate(limit_direction="both")), ativo)
+    extra = {f"r_para_S_{k}": rs[k] for k in ("ordem_LB_ok", "F_LB_ok", "p_LB_ok", "LjungBox_LB_ok",
+                                               "p_HAC_ordem_LB_ok", "p_placebo")}
+    return {**extra, "ativo": ativo, "dias_sem_indice_%": 100 * lacuna, "corr_com_S_prob": d["S"].corr(d["S_original"]),
+            "F_primaria": F1, "p_primaria": stats.f.sf(F1, 1, n - 4),
+            "p_primaria_placebo": (1 + np.sum(nulos >= F1)) / (1 + N_PERMUTACOES),
+            "ordem_BIC": bic, "F_r_para_S": F_rs, "p_r_para_S": p_rs, "LjungBox": lb,
+            "ccf_menos1": c[-1], "ccf_0": c[0], "ccf_mais1": c[1], "banda": 1.96 / np.sqrt(len(a))}
+
+
 if __name__ == "__main__":
     a = pd.DataFrame([direcao_r_para_s(painel(x), x) for x in ("PETR4", "BTC", "ETH")])
     b = corte()
+    c = pd.DataFrame([variante_titulo(x) for x in ("PETR4", "BTC", "ETH")])  # depois de A e B: nao muda o rng deles
     a.to_csv(RESULTS_DIR / "robustez_r_para_S.csv", index=False)
     b.to_csv(RESULTS_DIR / "robustez_corte.csv", index=False)
+    c.to_csv(RESULTS_DIR / "robustez_titulo.csv", index=False)
     pd.set_option("display.width", 250)
     print("== A) r -> S_prob\n", a.round(4).to_string(index=False))
     print("\n== B) corte das 17h (PETR4)\n", b.round(4).to_string(index=False))
+    print("\n== C) indice so com o ativo no titulo\n", c.round(4).to_string(index=False))

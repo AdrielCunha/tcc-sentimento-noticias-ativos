@@ -213,6 +213,31 @@ def alfa_krippendorff(tabela):
     return 1 - do / de
 
 
+def ic_bootstrap(h, m, reps=2000):
+    """IC de 95% (percentil) do kappa e da acuracia, reamostrando os itens."""
+    rng = np.random.default_rng(SEED)
+    h, m = np.asarray(h), np.asarray(m)
+    k, a = [], []
+    for _ in range(reps):
+        i = rng.integers(0, len(h), len(h))
+        k.append(cohen_kappa_score(h[i], m[i]) if len(set(h[i]) | set(m[i])) > 1 else np.nan)
+        a.append(np.mean(h[i] == m[i]))
+    q = lambda x: np.nanpercentile(x, [2.5, 97.5])
+    (ki, ks), (ai, as_) = q(k), q(a)
+    return {"kappa_IC95_inf": ki, "kappa_IC95_sup": ks, "acuracia_IC95_inf": ai, "acuracia_IC95_sup": as_}
+
+
+def pesos_populacao(d):
+    """A amostra tem ~1/3 de cada classe prevista; o corpus nao. Peso = P(ativo, classe) no corpus do idioma /
+    P(ativo, classe) na amostra, para estimar a acuracia na populacao de manchetes."""
+    from config import PROCESSED_DIR
+    pop = pd.concat([pd.read_parquet(PROCESSED_DIR / f"sentimento_{a}.parquet", columns=["p_pos", "p_neg", "p_neu"])
+                     .idxmax(axis=1).map(MAPA).to_frame("modelo").assign(ativo=a) for a in d["ativo"].unique()])
+    p_pop = pop.groupby(["ativo", "modelo"]).size() / len(pop)
+    p_am = d.groupby(["ativo", "modelo"]).size() / len(d)
+    return d.set_index(["ativo", "modelo"]).index.map(lambda c: p_pop.get(c, 0) / p_am[c]).values
+
+
 def avaliar():
     gab = pd.read_csv(DIR / "gabarito.csv")
     rot = {}
@@ -256,24 +281,28 @@ def avaliar():
         print(pd.DataFrame(confusion_matrix(d["humano"], d["modelo"], labels=["neg", "neu", "pos"]),
                            index=["h_neg", "h_neu", "h_pos"], columns=["m_neg", "m_neu", "m_pos"]))
         rep = classification_report(d["humano"], d["modelo"], output_dict=True, zero_division=0)
+        w = pesos_populacao(d)
         metricas.append({"idioma": idioma, "comparacao": "modelo x gabarito", "n": len(d),
                          "kappa": cohen_kappa_score(d["humano"], d["modelo"]), "acuracia": rep["accuracy"],
                          "f1_macro": rep["macro avg"]["f1-score"], "precisao_neg": rep["neg"]["precision"],
-                         "recall_neg": rep["neg"]["recall"]})
+                         "recall_neg": rep["neg"]["recall"],
+                         "acuracia_reponderada": np.average(d["humano"] == d["modelo"], weights=w),
+                         **ic_bootstrap(d["humano"], d["modelo"])})
         # o gabarito, com 2 anotadores, e o principal sempre que discordam: compara tambem com cada um e entre eles
         t = tab.loc[d["id"].values]
         for nome in [c for c in tab.columns if t[c].notna().any()]:
             par = pd.DataFrame({"h": t[nome].values, "m": d["modelo"].values}).dropna()
             par = par[par["h"] != "na"]
             metricas.append({"idioma": idioma, "comparacao": f"modelo x {nome}", "n": len(par),
-                             "kappa": cohen_kappa_score(par["h"], par["m"]), "acuracia": (par["h"] == par["m"]).mean()})
+                             "kappa": cohen_kappa_score(par["h"], par["m"]), "acuracia": (par["h"] == par["m"]).mean(),
+                             **ic_bootstrap(par["h"], par["m"])})
         humanos = t.dropna(axis=1, how="all").dropna()
         humanos = humanos[(humanos != "na").all(axis=1)]
         if humanos.shape[1] == 2 and len(humanos):
             a, b = humanos.columns
             metricas.append({"idioma": idioma, "comparacao": f"{a} x {b}", "n": len(humanos),
                              "kappa": cohen_kappa_score(humanos[a], humanos[b]),
-                             "acuracia": (humanos[a] == humanos[b]).mean()})
+                             "acuracia": (humanos[a] == humanos[b]).mean(), **ic_bootstrap(humanos[a], humanos[b])})
     metricas = pd.DataFrame(metricas)
     print("\n", metricas.round(3).to_string(index=False))
     metricas.to_csv(RESULTS_DIR / "validacao_metricas.csv", index=False)

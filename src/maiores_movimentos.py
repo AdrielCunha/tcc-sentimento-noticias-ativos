@@ -75,11 +75,22 @@ perfil.to_csv(RESULTS_DIR / "maiores_movimentos_perfil.csv", index=False)
 ESCAPE = {"\\": r"\textbackslash{}", "&": r"\&", "%": r"\%", "$": r"\$", "#": r"\#", "_": r"\_", "{": r"\{",
           "}": r"\}", "~": r"\textasciitilde{}", "^": r"\textasciicircum{}"}
 num = lambda v, casas: "n.d." if pd.isna(v) else f"${v:+.{casas}f}$".replace(".", ",")
+
+
+def manchete_tex(titulo, ativo):
+    """Escapa para LaTeX, marca o titulo truncado na fonte com [...] e poe em italico as manchetes em ingles."""
+    t = "".join(ESCAPE.get(c, c) for c in titulo).rstrip()
+    if t.endswith("...") or t.endswith("…"):
+        t = t.rstrip(".…").rstrip() + r" [\ldots]"
+    return rf"\textit{{{t}}}" if TODOS_ATIVOS[ativo]["tipo"] != "acao" else t
+
+
+assert manchete_tex("em Nov...", "PETR4") == r"em Nov [\ldots]" and manchete_tex("a", "BTC") == r"\textit{a}"
 linhas = []
 for ativo in ("PETR4", "BTC"):
     for sentido in ("alta", "queda"):
         for _, l in tabela[(tabela["ativo"] == ativo) & (tabela["sentido"] == sentido)].head(3).iterrows():
-            manchete = "".join(ESCAPE.get(c, c) for c in l["manchete_mais_repetida"])
+            manchete = manchete_tex(l["manchete_mais_repetida"], ativo)
             linhas.append(f"{ativo} & {pd.Timestamp(l['data']):%d/%m/%Y} & {num(l['retorno_%'], 1)} & "
                           f"{num(l['S_prob_vespera'], 2)} & {num(l['S_prob_dia'], 2)} & "
                           f"{num(l['S_prob_seguinte'], 2)} & {manchete} \\\\")
@@ -95,7 +106,7 @@ conhecidos.to_csv(RESULTS_DIR / "eventos_conhecidos.csv", index=False)
 linhas = [f"{l['evento']} & {l['ativo']} & {pd.Timestamp(l['data']):%d/%m/%Y} & {num(l['r_5_antes_%'], 1)} & "
           f"{num(l['r_dia_%'], 1)} & {num(l['r_5_desde_%'], 1)} & {num(l['S_vespera'], 2)} & {num(l['S_dia'], 2)} & "
           f"{num(l['S_seguinte'], 2)} & {l['cobertura_rel']:.1f}".replace(".", ",") + r"$\times$ & "
-          + "".join(ESCAPE.get(c, c) for c in l["manchete"]) + r" \\" for _, l in conhecidos.iterrows()]
+          + manchete_tex(l["manchete"], l["ativo"]) + r" \\" for _, l in conhecidos.iterrows()]
 cabecalho = [r"\setlength{\tabcolsep}{3pt}",
              r"\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.11\textwidth}lrrrrrrrr"
              r">{\raggedright\arraybackslash}p{0.27\textwidth}@{}}", r"\toprule",
