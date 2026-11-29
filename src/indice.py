@@ -26,11 +26,12 @@ timeline = pd.read_csv(RAW_DIR / "gdelt_timeline.csv", parse_dates=["data"])
 corte = int(HORA_CORTE_B3.split(":")[0])
 
 
-def dia_de_mercado(seen_utc, pregoes, tipo):
+def dia_de_mercado(seen_utc, pregoes, tipo, hora=corte):
+    """hora: corte do pregao (17h no trabalho; outros valores so para o teste de robustez)."""
     if tipo == "cripto":
         return seen_utc.dt.tz_localize(None).dt.normalize()
     local = seen_utc.dt.tz_convert(TZ_MERCADO)
-    dia = local.dt.tz_localize(None).dt.normalize() + pd.to_timedelta((local.dt.hour >= corte).astype(int), unit="D")
+    dia = local.dt.tz_localize(None).dt.normalize() + pd.to_timedelta((local.dt.hour >= hora).astype(int), unit="D")
     # proximo pregao >= dia (cobre fim de semana e feriado)
     idx = np.searchsorted(pregoes.values, dia.values, side="left")
     out = pd.Series(pd.NaT, index=dia.index)

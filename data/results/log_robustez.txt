@@ -1,0 +1,16 @@
+D:\TCC\implementacao\src\robustez.py:80: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  d = m[~m["title"].str.contains(FECHAMENTO)] if sem_fechamento else m
+D:\TCC\implementacao\src\robustez.py:104: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  linhas.append({"variante": nome, "manchetes_removidas_%": 100 * (1 - len(m[~m["title"].str.contains(FECHAMENTO)]) / len(m)) if sem else 0.0,
+== A) r -> S_prob
+ ativo  ordem_BIC    F_BIC  p_BIC  LjungBox_BIC  ordem_LB_ok  F_LB_ok  p_LB_ok  LjungBox_LB_ok  p_HAC_ordem_LB_ok  p_placebo  F_placebo_max
+PETR4          3  18.9543    0.0        0.0001            5  12.1313      0.0          0.8723                0.0      0.001         5.7453
+  BTC          5 103.6384    0.0        0.0352            6  89.5032      0.0          0.4833                0.0      0.001         3.4499
+  ETH          2 149.4331    0.0        0.0000            5  66.4880      0.0          0.1447                0.0      0.001         7.9378
+
+== B) corte das 17h (PETR4)
+                        variante  manchetes_removidas_%  dias_sem_indice_%  ordem_BIC  F_r_para_S  p_r_para_S  F_S_para_r_lag1  p_S_para_r_lag1  ccf_menos1   ccf_0  ccf_mais1  banda
+                 17h (original)                 0.0000             0.8584          3     18.9543         0.0           0.0001           0.9915      0.2293 -0.0231     0.0084 0.0576
+                            16h                 0.0000             0.8584          3     19.3462         0.0           0.0004           0.9838      0.2330 -0.0317     0.0102 0.0576
+                            18h                 0.0000             0.8584          3     16.0577         0.0           0.0002           0.9877      0.2108 -0.0009    -0.0009 0.0576
+17h sem manchetes de fechamento                 4.2255             0.8584          3     12.3065         0.0           0.0015           0.9696      0.1895 -0.0202     0.0128 0.0576
