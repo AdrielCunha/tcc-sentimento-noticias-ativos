@@ -1,0 +1,324 @@
+ativo,data,tipo,classe,assunto
+ITUB4,2022-01-13,"venda, compra ou cessão de ativos",pos,Aquisição da Ideal
+ITUB4,2022-02-10,remuneração aos acionistas,neu,Pagamento de JCP
+ITUB4,2022-02-10,"projeções, produção e resultados",neu,Projeções para o ano de 2022.
+ITUB4,2022-04-12,outros,neu,TECHFIN: PARCERIA ITAÚ UNIBANCO E TOTVS
+ITUB4,2022-04-29,"venda, compra ou cessão de ativos",pos,Aquisição adicional de participação na XP
+ITUB4,2022-07-08,"venda, compra ou cessão de ativos",pos,Participação estratégica na Avenue
+ITUB4,2022-08-08,remuneração aos acionistas,neu,Pagamento juros sobre o capital próprio.
+ITUB4,2022-08-08,"projeções, produção e resultados",neu,Projeções
+ITUB4,2022-08-25,"venda, compra ou cessão de ativos",neu,Renovação do programa de recompra de ações
+ITUB4,2022-11-28,remuneração aos acionistas,neu,Pagamento de Juros sobre Capital Próprio
+ITUB4,2022-12-09,remuneração aos acionistas,neu,Juros sobre Capital Próprio
+ITUB4,2023-02-07,"projeções, produção e resultados",neu,Projeções 2023
+ITUB4,2023-03-02,"venda, compra ou cessão de ativos",neu,Oferta Pública de Aquisição de Ações do Itaú Corpbanca
+ITUB4,2023-03-13,remuneração aos acionistas,neu,Pagamento de JCP
+ITUB4,2023-04-11,governo e órgãos públicos,neu,Acordo com o Governo do Estado do Paraná
+ITUB4,2023-06-06,outros,neu,Notícia divulgada na mídia: Banco Itaú Argentina
+ITUB4,2023-06-07,remuneração aos acionistas,neu,Pagamento de juros sobre o capital próprio.
+ITUB4,2023-08-07,"projeções, produção e resultados",neu,Revisão nas projeções 2023
+ITUB4,2023-08-24,"venda, compra ou cessão de ativos",pos,Venda do Banco Itaú Argentina.
+ITUB4,2023-09-06,remuneração aos acionistas,neu,Pagamento de Juros sobre o Capital Próprio
+ITUB4,2023-11-06,"projeções, produção e resultados",neu,Projeções
+ITUB4,2023-11-24,remuneração aos acionistas,neu,Pagamento de JCP - juros sobre o capital próprio
+ITUB4,2024-02-05,"venda, compra ou cessão de ativos",neu,Programa de Recompra de Ações.
+ITUB4,2024-02-05,"projeções, produção e resultados",neu,Projeções 2024
+ITUB4,2024-02-05,remuneração aos acionistas,neu,Pagamento de Dividendos e Juros sobre o Capital Próprio
+ITUB4,2024-03-04,remuneração aos acionistas,neu,Pagamento de juros sobre o capital próprio
+ITUB4,2024-06-06,remuneração aos acionistas,neu,Pagamento de Juros sobre o Capital Próprio
+ITUB4,2024-08-29,remuneração aos acionistas,neu,Pagamento de Juros sobre o Capital Próprio
+ITUB4,2024-11-04,"projeções, produção e resultados",neu,Projeções 2024
+ITUB4,2024-11-28,remuneração aos acionistas,neu,Pagamento de Juros sobre o Capital Próprio
+ITUB4,2025-02-05,remuneração aos acionistas,neu,Bonificação de Ações
+ITUB4,2025-02-05,remuneração aos acionistas,neu,Pagamento de Dividendos e Juros sobre o Capital Próprio.
+ITUB4,2025-02-05,"projeções, produção e resultados",neu,Projeções 2025
+ITUB4,2025-02-05,"venda, compra ou cessão de ativos",neu,Programa de Recompra de Ações
+ITUB4,2025-05-29,remuneração aos acionistas,neu,Pagamento de Juros sobre o Capital Próprio
+ITUB4,2025-08-05,remuneração aos acionistas,neu,Pagamento de Juros sobre o Capital Próprio
+ITUB4,2025-08-05,"projeções, produção e resultados",neu,Projeções 2025
+ITUB4,2025-11-04,"projeções, produção e resultados",neu,Projeções 2025
+ITUB4,2025-11-27,remuneração aos acionistas,neg,- Cancelamento de ações mantidas em tesouraria||- Pagamento de dividendos/JCP
+ITUB4,2025-12-18,remuneração aos acionistas,neu,Bonificação em ações
+ITUB4,2026-02-04,"projeções, produção e resultados",neu,Projeções 2026
+ITUB4,2026-02-04,"venda, compra ou cessão de ativos",neu,Programa de Recompra de Ações
+ITUB4,2026-02-26,remuneração aos acionistas,neu,Pagamento de Juros sobre Capital Próprio
+ITUB4,2026-05-08,outros,neg,Alteração do portal de divulgação de notícias
+ITUB4,2026-05-28,remuneração aos acionistas,neu,Pagamento de Juros sobre o Capital Próprio
+ITUB4,2026-08-04,"projeções, produção e resultados",neu,Projeções 2026
+PETR4,2022-01-14,"projeções, produção e resultados",neu,Petrobras sobre produção em 2021 e meta de 2022
+PETR4,2022-01-17,"venda, compra ou cessão de ativos",neg,Petrobras sobre venda de participação na Braskem
+PETR4,2022-01-28,"captação (notas, títulos, ofertas)",neg,Petrobras sobre cancelamento da oferta pública de ações da Braskem
+PETR4,2022-01-28,"venda, compra ou cessão de ativos",neg,Petrobras sobre venda de ativos do Polo Potiguar
+PETR4,2022-01-28,"projeções, produção e resultados",neu,Petrobras sobre Reservas Provadas em 2021
+PETR4,2022-01-28,"venda, compra ou cessão de ativos",neg,Petrobras sobre desinvestimento do Polo Urucu
+PETR4,2022-01-31,"venda, compra ou cessão de ativos",neu,Petrobras assina contrato para venda do Polo Potiguar
+PETR4,2022-02-04,"venda, compra ou cessão de ativos",neg,Petrobras conclui venda de ativos de E&ampP em Alagoas
+PETR4,2022-02-09,"projeções, produção e resultados",neu,Relatório de Produção e Vendas 4T21
+PETR4,2022-02-15,outros,neg,Petrobras e Gaspetro concluem saída da Gasmar
+PETR4,2022-02-22,"venda, compra ou cessão de ativos",neg,Petrobras sobre venda de ativos no Polo Norte Capixaba
+PETR4,2022-02-22,outros,neg,Petrobras realiza pré-pagamento parcial à Petros
+PETR4,2022-02-23,remuneração aos acionistas,neu,Petrobras sobre remuneração aos acionistas
+PETR4,2022-02-23,"venda, compra ou cessão de ativos",neg,Petrobras sobre venda de ativos no Polo Norte Capixaba
+PETR4,2022-03-04,"venda, compra ou cessão de ativos",neu,Petrobras sobre cessão de participação no campo de Búzios
+PETR4,2022-03-05,governo e órgãos públicos,neu,Petrobras sobre candidatos indicados pelo acionista controlador para os Conselhos de Administração e Fiscal
+PETR4,2022-03-28,governo e órgãos públicos,neg,Petrobras sobre ofício do Ministério das Minas e Energia
+PETR4,2022-04-04,"venda, compra ou cessão de ativos",neg,Petrobras sobre desinvestimento do Polo Marlim
+PETR4,2022-04-06,governo e órgãos públicos,neg,Petrobras sobre ofício do Ministério das Minas e Energia
+PETR4,2022-04-11,outros,neu,Petrobras divulga novo teaser de E&ampP na Bacia de Sergipe-Alagoas
+PETR4,2022-04-13,outros,neu,Petrobras sobre recebimento da compensação de Atapu
+PETR4,2022-04-19,outros,neu,Petrobras sobre recebimento da compensação de Atapu
+PETR4,2022-04-20,"venda, compra ou cessão de ativos",neg,Petrobras conclui venda de ativos de E&ampP na Bacia do Paraná
+PETR4,2022-04-26,outros,neu,Petrobras sobre recebimento da compensação de Atapu
+PETR4,2022-04-27,"projeções, produção e resultados",neu,Relatório de Produção e Vendas 1T22
+PETR4,2022-04-27,"venda, compra ou cessão de ativos",neg,Petrobras sobre venda do campo de Albacora Leste
+PETR4,2022-04-27,"venda, compra ou cessão de ativos",neu,Petrobras sobre venda de sua participação na Deten
+PETR4,2022-04-27,outros,neu,Petrobras sobre recebimento da compensação de Sépia
+PETR4,2022-04-27,outros,neu,Petrobras sobre celebração de contratos de Atapu e Sépia
+PETR4,2022-04-28,"venda, compra ou cessão de ativos",neg,Petrobras sobre venda do campo de Albacora Leste
+PETR4,2022-04-28,"venda, compra ou cessão de ativos",neu,Petrobras sobre venda de sua participação na Deten
+PETR4,2022-05-05,remuneração aos acionistas,neu,Petrobras sobre remuneração aos acionistas
+PETR4,2022-05-10,"venda, compra ou cessão de ativos",neg,Petrobras conclui venda de campos terrestres na Bahia
+PETR4,2022-05-10,"venda, compra ou cessão de ativos",neg,Petrobras conclui venda de ativo de E&ampP na Bacia Potiguar
+PETR4,2022-05-13,"venda, compra ou cessão de ativos",neg,Petrobras sobre desinvestimento na Bacia de Sergipe-Alagoas
+PETR4,2022-05-23,governo e órgãos públicos,neg,Petrobras sobre ofício do Ministério das Minas e Energia
+PETR4,2022-05-25,"venda, compra ou cessão de ativos",neu,Petrobras assina contrato para a venda da refinaria LUBNOR
+PETR4,2022-05-25,"governança (diretoria, conselho, presidente)",neg,Petrobras sobre pedido de convocação de Assembleia Geral Extraordinária
+PETR4,2022-05-30,governo e órgãos públicos,neg,Petrobras sobre ofício do Ministério das Minas e Energia
+PETR4,2022-05-31,"venda, compra ou cessão de ativos",neu,Petrobras divulga teaser para a venda da UFN III
+PETR4,2022-06-03,"venda, compra ou cessão de ativos",neu,Petrobras sobre venda de participação em empresa do setor elétrico
+PETR4,2022-06-09,governo e órgãos públicos,neg,Petrobras sobre ofício do Ministério das Minas e Energia
+PETR4,2022-06-20,"governança (diretoria, conselho, presidente)",neu,Petrobras sobre Presidente Interino
+PETR4,2022-06-20,governo e órgãos públicos,neu,Petrobras sobre mudança na Administração
+PETR4,2022-06-21,governo e órgãos públicos,neg,Petrobras sobre ofício do Ministério das Minas e Energia
+PETR4,2022-06-24,"venda, compra ou cessão de ativos",neg,Petrobras sobre venda de ativos de E&ampP na Bacia do Espírito Santo
+PETR4,2022-06-24,"governança (diretoria, conselho, presidente)",neg,Petrobras sobre manifestação do Comitê de Elegibilidade
+PETR4,2022-06-27,"governança (diretoria, conselho, presidente)",neu,Petrobras aprova eleição de Presidente
+PETR4,2022-06-27,"venda, compra ou cessão de ativos",neu,Petrobras divulga teasers para venda de ativos em refino e logística no país
+PETR4,2022-07-05,"venda, compra ou cessão de ativos",neu,Petrobras sobre venda de sua participação na Deten
+PETR4,2022-07-11,"venda, compra ou cessão de ativos",neg,Petrobras conclui venda da Gaspetro
+PETR4,2022-07-15,"venda, compra ou cessão de ativos",neu,Petrobras sobre recompra de debêntures
+PETR4,2022-07-21,"projeções, produção e resultados",neu,Relatório de Produção e Vendas 2T22
+PETR4,2022-07-27,"governança (diretoria, conselho, presidente)",pos,Petrobras sobre aprimoramento da governança da política de preços
+PETR4,2022-07-28,remuneração aos acionistas,neu,Petrobras sobre remuneração aos acionistas
+PETR4,2022-08-03,"venda, compra ou cessão de ativos",neg,Petrobras conclui venda de ativos de E&ampP no Espírito Santo
+PETR4,2022-08-04,"governança (diretoria, conselho, presidente)",neu,Petrobras sobre indicação de candidatos para a AGE
+PETR4,2022-08-05,"venda, compra ou cessão de ativos",neg,Petrobras conclui venda de campos terrestres no Ceará
+PETR4,2022-08-11,governo e órgãos públicos,neg,Petrobras sobre ofício do Ministério da Economia
+PETR4,2022-08-11,"venda, compra ou cessão de ativos",neg,Petrobras sobre venda de direitos minerários de potássio
+PETR4,2022-08-15,governo e órgãos públicos,neg,Petrobras sobre ofício do Ministério de Minas e Energia
+PETR4,2022-08-16,"venda, compra ou cessão de ativos",neg,Petrobras sobre venda de ativos de exploração na Bacia Potiguar
+PETR4,2022-08-19,"captação (notas, títulos, ofertas)",neu,Petrobras sobre emissão de notas comerciais
+PETR4,2022-09-05,"governança (diretoria, conselho, presidente)",neu,Petrobras sobre Diretor Executivo de Transformação Digital e Inovação
+PETR4,2022-09-08,"venda, compra ou cessão de ativos",neg,Petrobras sobre o campo de Albacora
+PETR4,2022-09-09,"captação (notas, títulos, ofertas)",neu,Petrobras sobre bookbuilding das notas comerciais
+PETR4,2022-09-21,"governança (diretoria, conselho, presidente)",neu,Petrobras sobre Diretor Executivo de Transformação Digital e Inovação - Rio
+PETR4,2022-09-30,"venda, compra ou cessão de ativos",neg,Petrobras sobre venda da rede de fibra óptica onshore
+PETR4,2022-10-14,"venda, compra ou cessão de ativos",neg,Petrobras sobre venda da Petrobras Operaciones S.A.
+PETR4,2022-10-24,"projeções, produção e resultados",neu,Relatório de Produção e Vendas 3T22
+PETR4,2022-10-27,"venda, compra ou cessão de ativos",neg,Petrobras sobre venda de participação em petroquímica
+PETR4,2022-11-03,remuneração aos acionistas,neu,Petrobras sobre remuneração aos acionistas
+PETR4,2022-11-04,"venda, compra ou cessão de ativos",neg,Petrobras conclui venda da SIX
+PETR4,2022-11-17,"venda, compra ou cessão de ativos",neg,Petrobras sobre venda da Refinaria REGAP
+PETR4,2022-11-24,"venda, compra ou cessão de ativos",neu,Petrobras sobre cessão de participação no campo de Búzios
+PETR4,2022-11-30,"projeções, produção e resultados",neu,Petrobras aprova Plano Estratégico 2023-2027
+PETR4,2022-11-30,outros,neu,Petrobras sobre Plano Petros
+PETR4,2022-11-30,"venda, compra ou cessão de ativos",neg,Petrobras conclui venda da REMAN
+PETR4,2022-12-06,"governança (diretoria, conselho, presidente)",neu,Petrobras sobre Presidente da Companhia
+PETR4,2022-12-20,"venda, compra ou cessão de ativos",neg,Petrobras conclui venda de ativos de E&ampP no Sergipe
+PETR4,2022-12-22,"venda, compra ou cessão de ativos",neu,Petrobras sobre participação em empresa do setor elétrico
+PETR4,2022-12-22,"venda, compra ou cessão de ativos",neg,Petrobras conclui venda do campo de Papa-Terra
+PETR4,2023-01-03,governo e órgãos públicos,neg,Petrobras sobre ofício do Ministério das Minas e Energia
+PETR4,2023-01-04,governo e órgãos públicos,neu,Petrobras sobre mudança na administração
+PETR4,2023-01-13,governo e órgãos públicos,neg,Petrobras sobre ofício do Ministério das Minas e Energia
+PETR4,2023-01-26,"projeções, produção e resultados",neu,Petrobras sobre Reservas Provadas em 2022
+PETR4,2023-01-26,"venda, compra ou cessão de ativos",neg,Petrobras conclui venda do campo de Albacora Leste
+PETR4,2023-01-26,"governança (diretoria, conselho, presidente)",neu,Petrobras aprova eleição de Presidente
+PETR4,2023-01-26,"venda, compra ou cessão de ativos",neg,Petrobras sobre recebimento da venda do campo de Albacora Leste
+PETR4,2023-02-01,governo e órgãos públicos,neg,Petrobras sobre resultado de julgamento do CARF
+PETR4,2023-02-02,"governança (diretoria, conselho, presidente)",neu,Petrobras sobre indicações para a Diretoria Executiva
+PETR4,2023-02-08,"projeções, produção e resultados",neu,Relatório de Produção e Vendas 4T22
+PETR4,2023-02-17,"governança (diretoria, conselho, presidente)",neu,Petrobras sobre indicações para Diretoria Executiva
+PETR4,2023-02-27,"governança (diretoria, conselho, presidente)",neu,Candidatos indicados pelo acionista controlador para o Conselho Fiscal
+PETR4,2023-02-28,governo e órgãos públicos,neu,Candidatos indicados pelo acionista controlador para o Conselho de Administração
+PETR4,2023-03-01,"governança (diretoria, conselho, presidente)",neg,Petrobras sobre retificação de candidato para o CA
+PETR4,2023-03-01,governo e órgãos públicos,neg,Petrobras sobre ofício do Ministério de Minas e Energia
+PETR4,2023-03-01,remuneração aos acionistas,neu,Petrobras sobre remuneração aos acionistas
+PETR4,2023-03-08,"governança (diretoria, conselho, presidente)",neg,Petrobras sobre retificação de candidato para o CA
+PETR4,2023-03-15,"governança (diretoria, conselho, presidente)",neu,Petrobras sobre indicações ao CA e ao CF
+PETR4,2023-03-22,"governança (diretoria, conselho, presidente)",neu,Petrobras sobre eleição da nova Diretoria Executiva
+PETR4,2023-03-29,governo e órgãos públicos,neg,Petrobras sobre ofício do Ministério de Minas e Energia
+PETR4,2023-04-12,"venda, compra ou cessão de ativos",neu,Petrobras sobre Polo Norte Capixaba
+PETR4,2023-04-26,"governança (diretoria, conselho, presidente)",neu,Petrobras sobre Diretoria de Transição Energética e Sustentabilidade
+PETR4,2023-04-26,outros,neu,Petrobras sobre ajuste organizacional
+PETR4,2023-04-26,"governança (diretoria, conselho, presidente)",neu,Petrobras sobre Diretoria de Governança e Conformidade
+PETR4,2023-04-27,remuneração aos acionistas,neu,Petrobras sobre pagamento de dividendos
+PETR4,2023-05-03,"projeções, produção e resultados",neu,Relatório de Produção e Vendas 1T23
+PETR4,2023-05-11,remuneração aos acionistas,neu,Petrobras sobre remuneração aos acionistas
+PETR4,2023-05-16,outros,neu,Petrobras sobre estratégia comercial de diesel e gasolina
+PETR4,2023-06-01,outros,neu,Petrobras sobre elementos estratégicos do PE 2024-28
+PETR4,2023-06-07,"venda, compra ou cessão de ativos",neg,Petrobras sobre Polo Potiguar
+PETR4,2023-06-12,remuneração aos acionistas,neu,Petrobras sobre pagamento de dividendos
+PETR4,2023-06-26,"captação (notas, títulos, ofertas)",neu,Petrobras sobre precificação de títulos globais
+PETR4,2023-06-27,outros,neu,Petrobras sobre contrato com a SCGÁS
+PETR4,2023-07-03,outros,neu,Petrobras sobre contrato com a COPERGÁS
+PETR4,2023-07-11,outros,neu,Petrobras sobre contrato com a COMGÁS
+PETR4,2023-07-26,"projeções, produção e resultados",neu,Relatório de Produção e Vendas 2T23
+PETR4,2023-07-28,remuneração aos acionistas,neu,Petrobras sobre Política de Remuneração dos Acionistas
+PETR4,2023-08-03,remuneração aos acionistas,neu,Petrobras sobre remuneração aos acionistas
+PETR4,2023-08-04,"venda, compra ou cessão de ativos",neu,Petrobras sobre programa de recompra de ações
+PETR4,2023-08-28,"venda, compra ou cessão de ativos",neu,Petrobras assina closing dos Polos Golfinho e Camarupim
+PETR4,2023-10-16,"projeções, produção e resultados",pos,Petrobras bate recordes mensal e trimestral de produção operada de óleo e gás
+PETR4,2023-10-26,"projeções, produção e resultados",neu,Relatório de Produção &amp Vendas 3T23
+PETR4,2023-10-26,governo e órgãos públicos,neg,Petrobras sobre resultado de julgamento do CARF
+PETR4,2023-11-09,"projeções, produção e resultados",neu,Petrobras revisa seu guidance de produção de óleo e gás e de CAPEX para 2023
+PETR4,2023-11-09,remuneração aos acionistas,neu,Petrobras sobre remuneração aos acionistas
+PETR4,2023-11-13,governo e órgãos públicos,neg,Decisão sobre RMNR no STF
+PETR4,2023-11-23,"projeções, produção e resultados",neu,Petrobras aprova Plano Estratégico 2024-2028+
+PETR4,2023-12-01,outros,neu,Petrobras inicia contratos com a CEG e a CEG RIO
+PETR4,2023-12-12,outros,neu,Petrobras aprova acordo com a Eletrobras
+PETR4,2023-12-21,"venda, compra ou cessão de ativos",neu,Petrobras sobre desinvestimentos de ativos
+PETR4,2023-12-22,outros,neu,Petrobras informa sobre equacionamento do Plano Petros
+PETR4,2024-01-26,"projeções, produção e resultados",neu,Petrobras sobre Reservas Provadas em 2023
+PETR4,2024-02-08,"projeções, produção e resultados",neu,Relatório de Produção e Vendas 4T23
+PETR4,2024-02-09,remuneração aos acionistas,neu,Petrobras sobre pagamento de dividendos
+PETR4,2024-03-07,remuneração aos acionistas,neu,Petrobras sobre remuneração aos acionistas
+PETR4,2024-03-13,remuneração aos acionistas,neu,Petrobras sobre pagamento de dividendos
+PETR4,2024-03-20,remuneração aos acionistas,neu,Petrobras sobre pagamento de dividendos
+PETR4,2024-04-03,governo e órgãos públicos,neu,Petrobras informa sobre indicações por minoritários para o Conselho de Administração e para o Conselho Fiscal
+PETR4,2024-04-11,outros,neu,Petrobras informa sobre decisão no âmbito de ação popular
+PETR4,2024-04-16,outros,neg,Petrobras informa sobre suspensão dos efeitos de decisão no âmbito de ação popular
+PETR4,2024-04-19,remuneração aos acionistas,neu,Petrobras informa sobre manifestação do Conselho de Administração sobre distribuição de dividendos
+PETR4,2024-04-22,"governança (diretoria, conselho, presidente)",neu,Petrobras informa sobre indicações por minoritários para o Conselho Fiscal
+PETR4,2024-04-22,outros,neu,Petrobras sobre voto múltiplo para a AGO
+PETR4,2024-04-25,remuneração aos acionistas,neu,Petrobras sobre pagamento de dividendos
+PETR4,2024-04-29,"projeções, produção e resultados",neu,Relatório de Produção e Vendas 1T24
+PETR4,2024-05-02,remuneração aos acionistas,neu,Petrobras sobre atualização dos valores dos proventos relativos aos dividendos extraordinários
+PETR4,2024-05-13,remuneração aos acionistas,neu,Petrobras sobre remuneração aos acionistas
+PETR4,2024-05-14,governo e órgãos públicos,neu,Petrobras sobre Ofício do Ministério de Minas e Energia
+PETR4,2024-05-14,"governança (diretoria, conselho, presidente)",neu,Petrobras sobre seu Presidente
+PETR4,2024-05-15,"governança (diretoria, conselho, presidente)",neu,Petrobras sobre Presidente da Companhia
+PETR4,2024-05-22,outros,neg,Petrobras informa sobre Cessação do gás no CADE
+PETR4,2024-05-22,outros,neg,Petrobras informa sobre Cessação do refino no CADE
+PETR4,2024-05-24,governo e órgãos públicos,neu,Conselho de Administração aprova a eleição da nova Presidente da Petrobras
+PETR4,2024-06-11,remuneração aos acionistas,neu,Atualização do valor por ação de dividendos e JCP do 1T24
+PETR4,2024-06-14,"governança (diretoria, conselho, presidente)",neu,Petrobras sobre indicações para a Diretoria Executiva
+PETR4,2024-06-17,outros,neu,Petrobras informa sobre adesão ao edital de Transação PGFN-RFB 6/2024
+PETR4,2024-07-29,"projeções, produção e resultados",neu,Relatório de Produção e Vendas 2T24
+PETR4,2024-08-05,"venda, compra ou cessão de ativos",neu,Encerramento do Programa de Recompra de Ações
+PETR4,2024-08-08,"projeções, produção e resultados",neu,Petrobras revisa projeção de CAPEX para 2024
+PETR4,2024-08-08,remuneração aos acionistas,neu,Petrobras informa sobre remuneração aos acionistas
+PETR4,2024-09-12,outros,neu,Petrobras informa sobre decisão favorável em arbitragem
+PETR4,2024-10-28,"projeções, produção e resultados",neu,Relatório de Produção e Vendas 3T24
+PETR4,2024-11-07,remuneração aos acionistas,neu,Petrobras informa sobre remuneração aos acionistas
+PETR4,2024-11-18,"projeções, produção e resultados",neu,Petrobras esclarece notícia sobre Plano de Negócios 2025-2029
+PETR4,2024-11-21,"projeções, produção e resultados",neu,Petrobras aprova Plano Estratégico 2050 e Plano de Negócios 2025-2029
+PETR4,2024-11-21,remuneração aos acionistas,neu,Petrobras sobre remuneração extraordinária aos acionistas
+PETR4,2025-01-29,"projeções, produção e resultados",neu,Petrobras informa sobre Reservas Provadas em 2024
+PETR4,2025-01-29,outros,neg,Petrobras informa sobre cancelamento de ações em tesouraria
+PETR4,2025-02-03,"projeções, produção e resultados",neu,Relatório de Produção e Vendas 4T24
+PETR4,2025-02-26,remuneração aos acionistas,neu,Petrobras informa sobre remuneração aos acionistas
+PETR4,2025-03-07,outros,neg,Petrobras assina acordo para encerrar litígio com a EIG Energy nos Estados Unidos
+PETR4,2025-04-29,"projeções, produção e resultados",neu,Relatório de Produção e Vendas 1T25
+PETR4,2025-05-12,remuneração aos acionistas,neu,Petrobras informa sobre remuneração aos acionistas
+PETR4,2025-05-26,"captação (notas, títulos, ofertas)",neu,Petrobras informa sobre potencial emissão de debêntures
+PETR4,2025-05-28,"captação (notas, títulos, ofertas)",neu,Petrobras aprova oferta pública de debêntures
+PETR4,2025-05-30,"captação (notas, títulos, ofertas)",neu,Petrobras anuncia Pedido de Registro de Oferta Pública de Debêntures
+PETR4,2025-07-29,"projeções, produção e resultados",neu,Relatório de Produção e Vendas 2T25
+PETR4,2025-08-07,remuneração aos acionistas,neu,Petrobras informa sobre remuneração aos acionistas
+PETR4,2025-08-07,outros,neu,Petrobras informa sobre Posicionamento em Distribuição
+PETR4,2025-08-20,governo e órgãos públicos,neu,Petrobras informa sobre Presidente do Conselho de Administração
+PETR4,2025-08-21,governo e órgãos públicos,neu,Petrobras aprova novo Presidente do Conselho de Administração
+PETR4,2025-10-24,"projeções, produção e resultados",neu,Relatório de Produção e Vendas 3T25
+PETR4,2025-11-06,remuneração aos acionistas,neu,Petrobras informa sobre remuneração aos acionistas
+PETR4,2025-11-27,"projeções, produção e resultados",neu,Petrobras aprova Plano de Negócios 2026-2030
+PETR4,2025-12-04,"projeções, produção e resultados",neu,Petrobras informa sobre resultado do Leilão de Áreas Não Contratadas
+PETR4,2025-12-18,outros,neu,Petrobras informa sobre novos contratos comerciais com a Braskem
+PETR4,2026-01-28,"projeções, produção e resultados",neu,Petrobras aumenta Reservas Provadas em 2025
+PETR4,2026-02-10,"projeções, produção e resultados",neu,Relatório de Produção e Vendas 4T25
+PETR4,2026-02-12,outros,neu,Petrobras informa sobre Braskem
+PETR4,2026-03-05,remuneração aos acionistas,neu,Petrobras informa sobre remuneração aos acionistas
+PETR4,2026-03-12,governo e órgãos públicos,neu,Petrobras informa sobre adesão à subvenção econômica à comercialização de óleo diesel
+PETR4,2026-03-31,governo e órgãos públicos,neu,Petrobras informa sobre Presidente do Conselho de Administração
+PETR4,2026-04-06,governo e órgãos públicos,neu,Petrobras informa sobre novo Presidente do Conselho de Administração
+PETR4,2026-04-23,outros,neu,Petrobras assina novo Acordo de Acionistas da Braskem
+PETR4,2026-04-27,"venda, compra ou cessão de ativos",pos,Petrobras amplia presença na Bacia de Campos com a aquisição de parte do ring-fence de Argonauta
+PETR4,2026-04-30,"projeções, produção e resultados",neu,Relatório de Produção e Vendas 1T26
+PETR4,2026-05-11,remuneração aos acionistas,neu,Petrobras informa sobre remuneração aos acionistas
+PETR4,2026-05-20,governo e órgãos públicos,neu,Petrobras informa sobre adesão à nova subvenção econômica
+PETR4,2026-06-02,governo e órgãos públicos,neu,Petrobras informa sobre adesão à nova subvenção econômica
+PETR4,2026-07-28,"projeções, produção e resultados",neu,Relatório de Produção e Vendas 2T26
+PETR4,2026-08-06,remuneração aos acionistas,neu,Petrobras informa sobre remuneração aos acionistas
+VALE3,2022-02-24,remuneração aos acionistas,neg,Vale anuncia distribuição de remuneração aos acionistas e cancelamento de ações em tesouraria
+VALE3,2022-02-24,"projeções, produção e resultados",neu,Modificação de Projeções Divulgadas
+VALE3,2022-04-27,"venda, compra ou cessão de ativos",neu,Aquisição de Ações de Emissão da Própria Companhia
+VALE3,2022-04-27,"projeções, produção e resultados",neu,Modificação de Projeções Divulgadas
+VALE3,2022-07-19,"projeções, produção e resultados",neu,Vale informa sobre atualização de projeções
+VALE3,2022-07-28,remuneração aos acionistas,neg,Vale anuncia distribuição de remuneração aos acionistas e cancelamento de ações em tesouraria
+VALE3,2022-09-07,"projeções, produção e resultados",pos,Vale apresenta iniciativas para alavancar o potencial do negócio de Metais Básicos e atualiza estimativas
+VALE3,2022-12-01,remuneração aos acionistas,neu,Vale anuncia declaração de remuneração aos acionistas
+VALE3,2022-12-07,"projeções, produção e resultados",neu,Vale informa sobre atualização de projeções
+VALE3,2023-02-16,remuneração aos acionistas,neu,Vale anuncia distribuição de remuneração aos acionistas
+VALE3,2023-03-31,outros,neu,Vale esclarece notícia em mídia
+VALE3,2023-07-27,remuneração aos acionistas,neu,Vale anuncia distribuição de remuneração aos acionistas
+VALE3,2023-07-27,"projeções, produção e resultados",neu,Vale informa sobre atualização de projeções
+VALE3,2023-07-27,"projeções, produção e resultados",pos,Vale anuncia parceria estratégica para acelerar o crescimento do seu negócio de Metais para Transição Energética
+VALE3,2023-10-17,"projeções, produção e resultados",neu,Vale informa sobre atualização de projeção
+VALE3,2023-10-26,remuneração aos acionistas,neu,Vale anuncia distribuição de remuneração aos acionistas e Aquisição de Ações de Emissão da Própria Companhia
+VALE3,2023-12-05,"projeções, produção e resultados",neu,Vale informa sobre atualização de projeções
+VALE3,2024-02-22,"venda, compra ou cessão de ativos",neu,Vale informa sobre proposta de incorporação
+VALE3,2024-02-22,remuneração aos acionistas,neu,Vale anuncia distribuição de remuneração aos acionistas
+VALE3,2024-02-22,outros,neu,Vale assina parceria com Anglo American em Minas-Rio
+VALE3,2024-03-08,"governança (diretoria, conselho, presidente)",neu,Vale informa sobre mandato do Presidente
+VALE3,2024-03-27,"venda, compra ou cessão de ativos",neu,Vale informa sobre aquisição de participação na Aliança Energia
+VALE3,2024-04-24,"projeções, produção e resultados",neu,Vale informa sobre atualização de projeção
+VALE3,2024-04-29,outros,neu,Vale esclarece sobre proposta de acordo
+VALE3,2024-04-30,outros,pos,Vale anuncia conclusão de acordo de parceria estratégica com a Manara Minerals
+VALE3,2024-06-12,outros,neu,Vale informa sobre nova proposta de acordo
+VALE3,2024-06-20,"projeções, produção e resultados",neu,Vale informa sobre atualização de projeções
+VALE3,2024-07-25,remuneração aos acionistas,neu,Vale anuncia remuneração aos acionistas
+VALE3,2024-08-06,outros,pos,Vale e Apollo estabelecem uma joint venture na Vale Oman Distribution Center
+VALE3,2024-08-26,"governança (diretoria, conselho, presidente)",neu,Vale anuncia a escolha de Gustavo Pimenta como próximo presidente
+VALE3,2024-09-11,"projeções, produção e resultados",neu,Vale informa sobre atualização de projeções
+VALE3,2024-09-20,"governança (diretoria, conselho, presidente)",neu,Vale informa sobre Vice-presidente Executivo de Finanças e  Relações com Investidores
+VALE3,2024-09-20,"governança (diretoria, conselho, presidente)",neu,Vale informa sobre o início do mandato do novo Presidente
+VALE3,2024-10-03,"venda, compra ou cessão de ativos",neu,Vale informa sobre proposta de incorporação
+VALE3,2024-10-11,"captação (notas, títulos, ofertas)",neu,Vale aprova oferta pública de debêntures
+VALE3,2024-10-18,outros,neg,Vale atualiza sobre negociação de acordo para reparação integral  pelo rompimento da barragem de Fundão da Samarco
+VALE3,2024-10-24,"projeções, produção e resultados",neu,Vale informa sobre atualização de projeções
+VALE3,2024-10-25,outros,neg,Vale chega a acordo definitivo com o Poder Público no Brasil para a reparação integral do rompimento da barragem de Fundão da Samarco
+VALE3,2024-10-25,"projeções, produção e resultados",neu,Vale informa sobre atualização de projeções
+VALE3,2024-11-28,remuneração aos acionistas,neu,Vale anuncia remuneração aos acionistas
+VALE3,2024-12-03,"projeções, produção e resultados",neu,Vale informa sobre atualização de projeções
+VALE3,2025-02-14,"venda, compra ou cessão de ativos",neu,Vale esclarece sobre alienação de participação na Aliança Energia
+VALE3,2025-02-19,remuneração aos acionistas,neu,Vale anuncia remuneração aos acionistas
+VALE3,2025-02-19,"projeções, produção e resultados",neu,Vale informa sobre atualização de projeções
+VALE3,2025-02-19,"venda, compra ou cessão de ativos",neu,Vale anuncia novo programa de recompra de ações
+VALE3,2025-02-24,"projeções, produção e resultados",neu,Modificação de Projeções Divulgadas||Vale informa sobre atualização de projeções
+VALE3,2025-03-31,outros,neu,Vale estabelece joint-venture em Aliança Energia
+VALE3,2025-05-22,"captação (notas, títulos, ofertas)",neu,Vale aprova oferta pública de debêntures
+VALE3,2025-07-02,"projeções, produção e resultados",neu,Modificação de Projeções Divulgadas||Vale informa sobre a atualização de projeção de produção de pelota
+VALE3,2025-07-31,remuneração aos acionistas,neu,Vale anuncia remuneração aos acionistas
+VALE3,2025-07-31,"venda, compra ou cessão de ativos",neu,Vale aprova o uso de instrumentos financeiros em apoio ao Programa de Recompra de Ações
+VALE3,2025-07-31,"projeções, produção e resultados",neu,Modificação de Projeções Divulgadas||Vale informa sobre a atualização de projeção do custo all-in de cobre
+VALE3,2025-08-28,"venda, compra ou cessão de ativos",neu,Vale atualiza sobre a repactuação dos contratos de concessão ferroviária
+VALE3,2025-09-10,"projeções, produção e resultados",neu,Vale atualiza projeções
+VALE3,2025-09-18,outros,pos,Vale conclui a formação de joint-venture na Aliança Energia
+VALE3,2025-10-06,"venda, compra ou cessão de ativos",neu,Vale informa início da oferta para aquisição facultativa de debêntures participativas pela Companhia
+VALE3,2025-10-30,"projeções, produção e resultados",neu,Desempenho da Vale no 3T25||Vale informa sobre a atualização de projeções dos custos all-in de cobre e níquel
+VALE3,2025-11-05,"venda, compra ou cessão de ativos",neu,Vale informa sobre a liquidação da aquisição facultativa de debêntures participativas pela Companhia
+VALE3,2025-11-14,"governança (diretoria, conselho, presidente)",neu,Vale atualiza sobre Reivindicação do Reino Unido
+VALE3,2025-11-19,"captação (notas, títulos, ofertas)",neu,"Vale precifica US$750 milhões em títulos subordinados com data  fixa para reajuste, com vencimento em 2056"
+VALE3,2025-11-27,remuneração aos acionistas,neu,Vale anuncia remuneração aos acionistas
+VALE3,2025-12-02,"projeções, produção e resultados",neu,Vale informa sobre atualização de projeções
+VALE3,2026-02-05,outros,neg,Vale informa sobre novos pedidos de bloqueio de recursos por autoridades
+VALE3,2026-02-09,outros,neg,Vale atualiza sobre pedidos de bloqueio de recursos por  autoridades
+VALE3,2026-02-23,"projeções, produção e resultados",neu,Modificação de Projeções Divulgadas
+VALE3,2026-03-31,"projeções, produção e resultados",neu,Atualização de projeções do negócio de Metais Básicos
+VALE3,2026-05-12,"projeções, produção e resultados",neu,Modificação de Projeções Divulgadas
+VALE3,2026-06-09,"projeções, produção e resultados",neu,Modificação de Projeções Divulgadas
+VALE3,2026-06-11,outros,neu,Vale informa sobre correspondência recebida da sua acionista Previ
+VALE3,2026-07-06,governo e órgãos públicos,neg,Vale informa sobre renúncia do presidente do Conselho de Administração
+VALE3,2026-07-22,governo e órgãos públicos,neg,Vale informa deliberação de convocação de AGE para destituição de membro do Conselho de Administração
+VALE3,2026-07-30,"projeções, produção e resultados",neu,Atualização de projeções
+VALE3,2026-07-30,remuneração aos acionistas,neu,Atualização de projeções||Distribuição de remuneração aos acionistas
+VALE3,2026-07-30,"venda, compra ou cessão de ativos",neu,Aquisição de Ações de Emissão da Própria Companhia

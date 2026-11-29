@@ -1,0 +1,20 @@
+ativo,tipo,n
+ITUB4,governo e órgãos públicos,1
+ITUB4,outros,3
+ITUB4,"projeções, produção e resultados",12
+ITUB4,remuneração aos acionistas,21
+ITUB4,"venda, compra ou cessão de ativos",9
+PETR4,"captação (notas, títulos, ofertas)",7
+PETR4,"governança (diretoria, conselho, presidente)",23
+PETR4,governo e órgãos públicos,29
+PETR4,outros,31
+PETR4,"projeções, produção e resultados",34
+PETR4,remuneração aos acionistas,30
+PETR4,"venda, compra ou cessão de ativos",49
+VALE3,"captação (notas, títulos, ofertas)",3
+VALE3,"governança (diretoria, conselho, presidente)",5
+VALE3,governo e órgãos públicos,2
+VALE3,outros,13
+VALE3,"projeções, produção e resultados",27
+VALE3,remuneração aos acionistas,13
+VALE3,"venda, compra ou cessão de ativos",11

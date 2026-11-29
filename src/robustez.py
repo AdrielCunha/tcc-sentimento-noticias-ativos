@@ -133,6 +133,67 @@ def variante_titulo(ativo):
             "ccf_menos1": c[-1], "ccf_0": c[0], "ccf_mais1": c[1], "banda": 1.96 / np.sqrt(len(a))}
 
 
+def har_com_sinal(ativo):
+    """D) O VAR usou S com sinal -> |r|; o HAR usou |S|. Aqui o HAR recebe S com sinal (so ele, e junto dos
+    termos originais), com o mesmo p-valor HAC e o mesmo placebo do ganho de R2 de analise_series.py."""
+    p = painel(ativo)
+    v = p["r"].abs()
+    base = pd.DataFrame({"y": v.shift(-1), "d": v, "w": v.rolling(5).mean(), "m": v.rolling(22).mean()})
+    linhas = []
+    # "+ r_t": controle do efeito alavancagem (queda hoje -> volatilidade amanha); S reage a r_t no mesmo dia,
+    # entao sem esse controle S pode so estar carregando o sinal do retorno. Aqui so S e deslocado no placebo.
+    for nome, extra in (("S com sinal", pd.DataFrame({"S": p["S_prob"]})),
+                        ("S com sinal + r_t", pd.DataFrame({"S": p["S_prob"], "r_t": p["r"]})),
+                        ("S com sinal + termos originais",
+                         pd.DataFrame({"S": p["S_prob"], "abs_S": p["S_prob"].abs(), "log_N": np.log1p(p["N_t"]),
+                                       "D_t": p["D_t"].interpolate(limit_direction="both"),
+                                       "abs_tom": p["tom_gdelt"].interpolate(limit_direction="both").abs()}))):
+        d = base.join(extra).dropna()
+        d = (d - d.mean()) / d.std()
+        ctrl = ["d", "w", "m"] + [c for c in extra if c == "r_t"]  # r_t e controle, fica no modelo base
+        noticia = [c for c in extra if c != "r_t"]
+        m0 = sm.OLS(d["y"], sm.add_constant(d[ctrl])).fit(cov_type="HAC", cov_kwds={"maxlags": 5})
+        m1 = sm.OLS(d["y"], sm.add_constant(d.drop(columns="y"))).fit(cov_type="HAC", cov_kwds={"maxlags": 5})
+        X0, Y = sm.add_constant(d[ctrl]).values, d["y"].values
+        ex, n = d[noticia].values, len(d)
+        r2 = lambda X: 1 - np.sum((Y - X @ np.linalg.lstsq(X, Y, rcond=None)[0]) ** 2) / np.sum((Y - Y.mean()) ** 2)
+        nulos = np.array([r2(np.column_stack([X0, np.roll(ex, rng.integers(30, n - 30), axis=0)])) - m0.rsquared
+                          for _ in range(N_PERMUTACOES)])
+        dR2 = m1.rsquared - m0.rsquared
+        linhas.append({"ativo": ativo, "variante": nome, "n": n, "coef_S": m1.params["S"], "p_HAC_S": m1.pvalues["S"],
+                       "R2_HAR": m0.rsquared, "R2_com_noticia": m1.rsquared,
+                       "p_placebo_dR2": (1 + np.sum(nulos >= dR2)) / (1 + N_PERMUTACOES)})
+    return linhas
+
+
+def sem_tendencia(ativo):
+    """E) KPSS com tendencia ('ct') e S x |r| (contemporaneo, HAC) e S -> |r| (Granger + placebo circular) com as
+    series originais e sem tendencia (menos a media dos 90 dias ANTERIORES, como no volume). Se a tendencia
+    comum (cobertura e volatilidade caindo juntas) inflasse a significancia, ela cairia na versao sem tendencia."""
+    from statsmodels.tsa.stattools import kpss
+    p = painel(ativo)
+    p["abs_r"] = p["r"].abs()
+    kp = {f"KPSS_ct_p_{c}": kpss(v.dropna(), regression="ct", nlags="auto")[1]
+          for c, v in (("S_prob", p["S_prob"]), ("abs_r", p["abs_r"]), ("log_N", np.log1p(p["N_t"])))}
+    linhas = []
+    for versao in ("original", "sem tendencia (90 dias)"):
+        d = p[["S_prob", "abs_r"]]
+        if versao != "original":
+            d = d - d.rolling(90, min_periods=30).mean().shift(1)
+        d = d.dropna()
+        z = (d - d.mean()) / d.std()
+        ols = sm.OLS(z["abs_r"], sm.add_constant(z["S_prob"])).fit(cov_type="HAC", cov_kwds={"maxlags": 5})
+        bic = max(1, VAR(d[["abs_r", "S_prob"]].values).select_order(10).bic)
+        F, pv, lb = granger_var(d[["abs_r", "S_prob"]], bic)
+        s, v, n = d["S_prob"].values, d["abs_r"].values, len(d)
+        F_ols = granger_F(v, s, bic)
+        nulos = np.array([granger_F(v, np.roll(s, rng.integers(30, n - 30)), bic) for _ in range(N_PERMUTACOES)])
+        linhas.append({"ativo": ativo, "versao": versao, "n": n, **kp, "corr_S_absr": ols.params["S_prob"],
+                       "p_HAC_corr": ols.pvalues["S_prob"], "ordem_BIC": bic, "F_S_para_absr": F,
+                       "p_S_para_absr": pv, "p_placebo_S_para_absr": (1 + np.sum(nulos >= F_ols)) / (1 + N_PERMUTACOES)})
+    return linhas
+
+
 if __name__ == "__main__":
     a = pd.DataFrame([direcao_r_para_s(painel(x), x) for x in ("PETR4", "BTC", "ETH")])
     b = corte()
@@ -140,6 +201,14 @@ if __name__ == "__main__":
     a.to_csv(RESULTS_DIR / "robustez_r_para_S.csv", index=False)
     b.to_csv(RESULTS_DIR / "robustez_corte.csv", index=False)
     c.to_csv(RESULTS_DIR / "robustez_titulo.csv", index=False)
+    d = pd.DataFrame([l for x in ("PETR4", "BTC", "ETH") for l in har_com_sinal(x)])  # depois de A, B e C
+    from statsmodels.stats.multitest import multipletests
+    d["q_FDR_placebo"] = multipletests(d["p_placebo_dR2"], method="fdr_bh")[1]  # familia: as 9 linhas de D
+    d.to_csv(RESULTS_DIR / "robustez_har_sinal.csv", index=False)
+    print("\n== D) HAR com S com sinal\n", d.round(4).to_string(index=False))
+    e = pd.DataFrame([l for x in ("PETR4", "BTC", "ETH") for l in sem_tendencia(x)])  # depois de A-D
+    e.to_csv(RESULTS_DIR / "robustez_tendencia.csv", index=False)
+    print("\n== E) tendencia\n", e.round(4).to_string(index=False))
     pd.set_option("display.width", 250)
     print("== A) r -> S_prob\n", a.round(4).to_string(index=False))
     print("\n== B) corte das 17h (PETR4)\n", b.round(4).to_string(index=False))

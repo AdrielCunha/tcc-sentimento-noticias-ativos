@@ -55,7 +55,9 @@ recria. Para estimar o custo antes de rodar: `python src/coletar_bigquery.py --p
 | 9 | `descritivas.py` | números descritivos citados no artigo | `data/results/descritivas_*.csv` |
 | 10 | `maiores_movimentos.py` | 20 maiores altas e quedas de cada ativo × sentimento antes e depois; manchete mais repetida | `data/results/maiores_movimentos*` |
 | 11 | `figuras.py` | figuras do artigo (CCF, placebo, maiores movimentos) | `graficos/*.pdf` |
-| — | `robustez.py` | retorno → sentimento com mais defasagens, HAC e placebo; índice com corte às 16h/18h e sem manchetes de fechamento; índice só com o ativo no título | `data/results/robustez_*.csv` |
+| — | `robustez.py` | retorno → sentimento com mais defasagens, HAC e placebo; índice com corte às 16h/18h e sem manchetes de fechamento; índice só com o ativo no título; HAR com sentimento com sinal; séries sem tendência | `data/results/robustez_*.csv` |
+| — | `vazamento_ccf.py` | CCF em +1 nas criptos: pré-branqueamento de Haugh, filtro AR(1) e simulação | `data/results/vazamento_ccf.csv` |
+| — | `cvm_assuntos.py` | tipos de fato relevante por palavras-chave do assunto | `data/results/cvm_assuntos*.csv` |
 | — | `poder.py` | poder da hipótese primária: efeito conhecido injetado no retorno real, efeito mínimo detectável | `data/results/poder_*.csv` |
 | — | `episodios.py` | busca exploratória: maiores altas e quedas acumuladas em 5 pregões e choques simultâneos em vários ativos | `data/results/episodios.csv`, `choques_comuns.csv` |
 | — | `autoteste_sementes.py` | autoteste em 50 sementes: taxa de falso positivo de cada teste | `data/results/autoteste/sementes_resumo.csv` |
