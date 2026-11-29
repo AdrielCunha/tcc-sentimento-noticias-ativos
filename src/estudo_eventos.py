@@ -14,8 +14,13 @@ CVM sem hora de entrega -> a janela principal e CAR[0,+1], nao so t=0.
 
 Saida: data/results/eventos_resumo.csv (+ eventos_detalhe.csv)
 
-    python src/estudo_eventos.py
+    python src/estudo_eventos.py [--espacamento=11]
+
+--espacamento: minimo de pregoes entre dois eventos do mesmo ativo (padrao 5). Com a janela [-5,+5] (11
+pregoes), so 11 garante janelas sem dia em comum; a saida vai com sufixo _esp11 (teste de sensibilidade).
 """
+import sys
+
 import numpy as np
 import pandas as pd
 from scipy import stats
@@ -25,6 +30,8 @@ from config import (JANELA_ESTIMACAO, JANELA_EVENTOS, MIN_NOTICIAS_DIA, PERCENTI
                     RESULTS_DIR, TODOS_ATIVOS)
 
 L0, L1 = JANELA_EVENTOS
+ESPACAMENTO = next((int(a.split("=")[1]) for a in sys.argv if a.startswith("--espacamento=")), 5)
+SUFIXO = "" if ESPACAMENTO == 5 else f"_esp{ESPACAMENTO}"
 JANELAS_CAR = {"CAR[-5,-1]": (-5, -1), "AR[0]": (0, 0), "CAR[0,+1]": (0, 1), "CAR[-1,+1]": (-1, 1),
                "CAR[+2,+5]": (2, 5), "CAR[-5,+5]": (-5, 5)}
 
@@ -73,7 +80,7 @@ def rodar(eventos, nome):
     for ativo, ev in eventos.groupby("ativo"):
         idx = ret[ativo].dropna().index
         ev = ev.assign(t0=np.searchsorted(idx.values, ev["dia"].values)).sort_values("t0")
-        ev = ev[ev["t0"].diff().fillna(99) >= 5]  # sobreposicao
+        ev = ev[ev["t0"].diff().fillna(99) >= ESPACAMENTO]  # sobreposicao
         for _, e in ev.iterrows():
             res = anormais(ativo, int(e["t0"]))
             if res is None:
@@ -133,9 +140,12 @@ res = pd.concat([r for r in (res_a, res_b) if r is not None])
 # a grade (conjunto x ativo x grupo x janela) tem dezenas de testes: mesma regra do Granger, FDR sobre tudo
 ok = res["p_BMP"].notna()
 res.loc[ok, "q_FDR"] = multipletests(res.loc[ok, "p_BMP"], method="fdr_bh")[1]
-res.to_csv(RESULTS_DIR / "eventos_resumo.csv", index=False)
+# sensibilidade a familia: so as acoes (conjunto A inteiro + conjunto B das tres acoes; o "TODOS" do B mistura cripto)
+so_acoes = ok & (res["ativo"].isin(["PETR4", "VALE3", "ITUB4"]) | ((res["conjunto"] == "A_CVM") & (res["ativo"] == "TODOS")))
+res.loc[so_acoes, "q_FDR_so_acoes"] = multipletests(res.loc[so_acoes, "p_BMP"], method="fdr_bh")[1]
+res.to_csv(RESULTS_DIR / f"eventos_resumo{SUFIXO}.csv", index=False)
 pd.concat([d for d in (det_a, det_b) if d is not None]).drop(columns=["ar", "resid"]).to_csv(
-    RESULTS_DIR / "eventos_detalhe.csv", index=False)
+    RESULTS_DIR / f"eventos_detalhe{SUFIXO}.csv", index=False)
 
 pd.set_option("display.width", 200)
 print(res[res["janela"].isin(["CAR[-5,-1]", "AR[0]", "CAR[0,+1]", "CAR[+2,+5]"])]

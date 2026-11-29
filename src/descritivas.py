@@ -33,7 +33,8 @@ for ativo in TODOS_ATIVOS:
                       "max_dia": por_dia.max(), "dia_do_max": por_dia.idxmax().date(),
                       "pct_termo_no_titulo": s["em_titulo"].mean(),
                       "pct_repetidas_mesmo_dia": 1 - len(s.assign(d=dia).drop_duplicates(["d", "title"])) / len(s),
-                      "pct_dias_com_indice": p["S_prob"].notna().mean()})
+                      "pct_dias_com_indice": p["S_prob"].notna().mean(),
+                      "manchetes_nos_indices": int(p["N_t"].sum())})  # sem repetidas, no calendario do ativo
     for ano, n in por_dia.groupby(por_dia.index.year):
         anual.append({"ativo": ativo, "ano": ano, "media_dia": n.mean()})
     if p["S_prob"].notna().mean() > 0.8:  # so os ativos com serie diaria

@@ -1,0 +1,105 @@
+conjunto ativo    grupo     janela  n  CAR_medio_%  t_BMP  p_BMP  z_Corrado_t0  R2_medio  q_FDR
+   A_CVM ITUB4 negativo CAR[-5,-1]  2       -1.549    NaN    NaN           NaN     0.642    NaN
+   A_CVM ITUB4 negativo      AR[0]  2        0.202    NaN    NaN         0.672     0.642    NaN
+   A_CVM ITUB4 negativo  CAR[0,+1]  2        1.037    NaN    NaN           NaN     0.642    NaN
+   A_CVM ITUB4 negativo CAR[+2,+5]  2        0.972    NaN    NaN           NaN     0.642    NaN
+   A_CVM ITUB4   neutro CAR[-5,-1] 25        0.044  0.192  0.849           NaN     0.533  0.932
+   A_CVM ITUB4   neutro      AR[0] 25       -0.073 -0.118  0.907        -0.988     0.533  0.958
+   A_CVM ITUB4   neutro  CAR[0,+1] 25        0.452  1.071  0.295           NaN     0.533  0.594
+   A_CVM ITUB4   neutro CAR[+2,+5] 25        0.056  0.101  0.920           NaN     0.533  0.962
+   A_CVM ITUB4 positivo CAR[-5,-1]  2        0.247    NaN    NaN           NaN     0.417    NaN
+   A_CVM ITUB4 positivo      AR[0]  2        1.187    NaN    NaN         1.351     0.417    NaN
+   A_CVM ITUB4 positivo  CAR[0,+1]  2        0.054    NaN    NaN           NaN     0.417    NaN
+   A_CVM ITUB4 positivo CAR[+2,+5]  2        0.553    NaN    NaN           NaN     0.417    NaN
+   A_CVM PETR4 negativo CAR[-5,-1]  2       -1.949    NaN    NaN           NaN     0.345    NaN
+   A_CVM PETR4 negativo      AR[0]  2        0.235    NaN    NaN         0.358     0.345    NaN
+   A_CVM PETR4 negativo  CAR[0,+1]  2        0.794    NaN    NaN           NaN     0.345    NaN
+   A_CVM PETR4 negativo CAR[+2,+5]  2       -0.489    NaN    NaN           NaN     0.345    NaN
+   A_CVM PETR4   neutro CAR[-5,-1] 13        1.072  1.436  0.177           NaN     0.247  0.491
+   A_CVM PETR4   neutro      AR[0] 13        0.299  1.170  0.265         0.925     0.247  0.570
+   A_CVM PETR4   neutro  CAR[0,+1] 13       -0.377 -0.515  0.616           NaN     0.247  0.854
+   A_CVM PETR4   neutro CAR[+2,+5] 13       -0.009 -0.056  0.956           NaN     0.247  0.982
+   A_CVM PETR4 positivo CAR[-5,-1]  1       -4.127    NaN    NaN           NaN     0.331    NaN
+   A_CVM PETR4 positivo      AR[0]  1        3.038    NaN    NaN         1.560     0.331    NaN
+   A_CVM PETR4 positivo  CAR[0,+1]  1        6.741    NaN    NaN           NaN     0.331    NaN
+   A_CVM PETR4 positivo CAR[+2,+5]  1        0.324    NaN    NaN           NaN     0.331    NaN
+   A_CVM VALE3 negativo CAR[-5,-1]  3        0.110  0.216  0.849           NaN     0.259  0.932
+   A_CVM VALE3 negativo      AR[0]  3       -1.403 -1.054  0.402        -1.268     0.259  0.685
+   A_CVM VALE3 negativo  CAR[0,+1]  3       -1.895 -0.722  0.545           NaN     0.259  0.805
+   A_CVM VALE3 negativo CAR[+2,+5]  3       -2.582 -1.664  0.238           NaN     0.259  0.552
+   A_CVM VALE3   neutro CAR[-5,-1] 24        0.122  0.536  0.597           NaN     0.275  0.840
+   A_CVM VALE3   neutro      AR[0] 24        0.684  2.337  0.029         1.811     0.275  0.171
+   A_CVM VALE3   neutro  CAR[0,+1] 24        0.484  1.423  0.168           NaN     0.275  0.479
+   A_CVM VALE3   neutro CAR[+2,+5] 24       -0.508 -1.204  0.241           NaN     0.275  0.552
+   A_CVM VALE3 positivo CAR[-5,-1]  1       -4.413    NaN    NaN           NaN     0.223    NaN
+   A_CVM VALE3 positivo      AR[0]  1        5.649    NaN    NaN         1.719     0.223    NaN
+   A_CVM VALE3 positivo  CAR[0,+1]  1        5.264    NaN    NaN           NaN     0.223    NaN
+   A_CVM VALE3 positivo CAR[+2,+5]  1       -0.073    NaN    NaN           NaN     0.223    NaN
+   A_CVM TODOS negativo CAR[-5,-1]  7       -0.953 -1.007  0.353           NaN     0.393  0.649
+   A_CVM TODOS negativo      AR[0]  7       -0.477 -0.731  0.492        -0.278     0.393  0.769
+   A_CVM TODOS negativo  CAR[0,+1]  7       -0.289 -0.268  0.797           NaN     0.393  0.932
+   A_CVM TODOS negativo CAR[+2,+5]  7       -0.968 -0.652  0.539           NaN     0.393  0.805
+   A_CVM TODOS   neutro CAR[-5,-1] 62        0.290  1.179  0.243           NaN     0.373  0.552
+   A_CVM TODOS   neutro      AR[0] 62        0.298  1.481  0.144         1.274     0.373  0.431
+   A_CVM TODOS   neutro  CAR[0,+1] 62        0.290  1.117  0.268           NaN     0.373  0.570
+   A_CVM TODOS   neutro CAR[+2,+5] 62       -0.176 -0.739  0.463           NaN     0.373  0.732
+   A_CVM TODOS positivo CAR[-5,-1]  4       -2.011 -1.332  0.275           NaN     0.347  0.570
+   A_CVM TODOS positivo      AR[0]  4        2.765  3.113  0.053         2.613     0.347  0.215
+   A_CVM TODOS positivo  CAR[0,+1]  4        3.028  1.703  0.187           NaN     0.347  0.496
+   A_CVM TODOS positivo CAR[+2,+5]  4        0.339  0.195  0.858           NaN     0.347  0.932
+ B_GDELT   BTC negativo CAR[-5,-1] 25       -2.953 -3.076  0.005           NaN       NaN  0.049
+ B_GDELT   BTC negativo      AR[0] 25       -1.983 -3.815  0.001        -2.978       NaN  0.014
+ B_GDELT   BTC negativo  CAR[0,+1] 25       -2.084 -2.272  0.032           NaN       NaN  0.172
+ B_GDELT   BTC negativo CAR[+2,+5] 25        2.264  1.837  0.079           NaN       NaN  0.299
+ B_GDELT   BTC positivo CAR[-5,-1] 26        2.861  3.425  0.002           NaN       NaN  0.024
+ B_GDELT   BTC positivo      AR[0] 26        1.373  4.370  0.000         3.343       NaN  0.011
+ B_GDELT   BTC positivo  CAR[0,+1] 26        1.598  2.205  0.037           NaN       NaN  0.172
+ B_GDELT   BTC positivo CAR[+2,+5] 26       -0.593 -0.279  0.782           NaN       NaN  0.932
+ B_GDELT   ETH negativo CAR[-5,-1] 23       -3.466 -2.435  0.023           NaN       NaN  0.157
+ B_GDELT   ETH negativo      AR[0] 23       -1.668 -1.703  0.103        -1.299       NaN  0.366
+ B_GDELT   ETH negativo  CAR[0,+1] 23       -2.550 -1.789  0.087           NaN       NaN  0.321
+ B_GDELT   ETH negativo CAR[+2,+5] 23       -0.146 -0.196  0.846           NaN       NaN  0.932
+ B_GDELT   ETH positivo CAR[-5,-1] 23        4.275  3.574  0.002           NaN       NaN  0.024
+ B_GDELT   ETH positivo      AR[0] 23       -0.025 -0.238  0.814         0.163       NaN  0.932
+ B_GDELT   ETH positivo  CAR[0,+1] 23       -0.379 -0.391  0.700           NaN       NaN  0.932
+ B_GDELT   ETH positivo CAR[+2,+5] 23        0.549  0.501  0.621           NaN       NaN  0.854
+ B_GDELT ITUB4 negativo CAR[-5,-1] 12       -0.447 -1.040  0.321           NaN     0.517  0.614
+ B_GDELT ITUB4 negativo      AR[0] 12        0.032  0.182  0.859         0.088     0.517  0.932
+ B_GDELT ITUB4 negativo  CAR[0,+1] 12        0.155  0.468  0.649           NaN     0.517  0.880
+ B_GDELT ITUB4 negativo CAR[+2,+5] 12        0.646  0.867  0.404           NaN     0.517  0.685
+ B_GDELT ITUB4 positivo CAR[-5,-1] 15       -0.046 -0.343  0.736           NaN     0.493  0.932
+ B_GDELT ITUB4 positivo      AR[0] 15       -0.093 -0.631  0.538        -0.513     0.493  0.805
+ B_GDELT ITUB4 positivo  CAR[0,+1] 15       -0.122 -0.362  0.723           NaN     0.493  0.932
+ B_GDELT ITUB4 positivo CAR[+2,+5] 15        0.201  0.142  0.889           NaN     0.493  0.947
+ B_GDELT PETR4 negativo CAR[-5,-1]  9        1.834  1.371  0.208           NaN     0.361  0.538
+ B_GDELT PETR4 negativo      AR[0]  9       -0.046  0.242  0.815         0.556     0.361  0.932
+ B_GDELT PETR4 negativo  CAR[0,+1]  9        0.706  1.335  0.219           NaN     0.361  0.549
+ B_GDELT PETR4 negativo CAR[+2,+5]  9       -1.400 -1.780  0.113           NaN     0.361  0.379
+ B_GDELT PETR4 positivo CAR[-5,-1]  8       -0.360 -0.604  0.565           NaN     0.170  0.805
+ B_GDELT PETR4 positivo      AR[0]  8        0.671  1.471  0.185         1.116     0.170  0.496
+ B_GDELT PETR4 positivo  CAR[0,+1]  8        0.855  1.041  0.333           NaN     0.170  0.621
+ B_GDELT PETR4 positivo CAR[+2,+5]  8       -0.055  0.213  0.837           NaN     0.170  0.932
+ B_GDELT VALE3 negativo CAR[-5,-1] 13       -0.053  0.082  0.936           NaN     0.245  0.970
+ B_GDELT VALE3 negativo      AR[0] 13       -0.869 -2.804  0.016        -1.826     0.245  0.113
+ B_GDELT VALE3 negativo  CAR[0,+1] 13       -1.357 -2.425  0.032           NaN     0.245  0.172
+ B_GDELT VALE3 negativo CAR[+2,+5] 13        0.016  0.265  0.796           NaN     0.245  0.932
+ B_GDELT VALE3 positivo CAR[-5,-1] 14        0.395  0.353  0.730           NaN     0.275  0.932
+ B_GDELT VALE3 positivo      AR[0] 14       -0.002 -0.201  0.844         0.418     0.275  0.932
+ B_GDELT VALE3 positivo  CAR[0,+1] 14       -0.116 -0.257  0.801           NaN     0.275  0.932
+ B_GDELT VALE3 positivo CAR[+2,+5] 14        1.010  2.502  0.027           NaN     0.275  0.168
+ B_GDELT TODOS negativo CAR[-5,-1] 82       -1.745 -2.147  0.035           NaN     0.372  0.172
+ B_GDELT TODOS negativo      AR[0] 82       -1.211 -3.484  0.001        -3.229     0.372  0.014
+ B_GDELT TODOS negativo  CAR[0,+1] 82       -1.465 -2.712  0.008           NaN     0.372  0.066
+ B_GDELT TODOS negativo CAR[+2,+5] 82        0.593  1.045  0.299           NaN     0.372  0.594
+ B_GDELT TODOS positivo CAR[-5,-1] 86        2.031  3.107  0.003           NaN     0.341  0.027
+ B_GDELT TODOS positivo      AR[0] 86        0.454  1.886  0.063         2.188     0.341  0.246
+ B_GDELT TODOS positivo  CAR[0,+1] 86        0.421  1.165  0.247           NaN     0.341  0.552
+ B_GDELT TODOS positivo CAR[+2,+5] 86        0.162  0.820  0.414           NaN     0.341  0.685
+
+|AR| em [0,+1] / |residuo| da estimacao (1 = nada acontece):
+       mean  median  count
+ativo                     
+ITUB4  1.39    1.15     29
+PETR4  1.34    0.94     16
+VALE3  1.33    1.27     28
+t (abs_ratio > 1): 0.7728637394854255
