@@ -96,7 +96,7 @@ CASOS = [("BTC", "Quebra da FTX", "BTC: quebra da FTX"),
          ("PETR4", "Demissão do presidente da Petrobras", "PETR4: troca do presidente")]
 JAN = 10  # pregoes (ou dias, nas criptos) antes e depois do evento
 ev = pd.read_csv(RESULTS_DIR / "eventos_conhecidos.csv", parse_dates=["data"])
-fig, eixos = plt.subplots(2, 2, figsize=(7.0, 3.4), sharex=True, constrained_layout=True)
+fig, eixos = plt.subplots(2, 2, figsize=(7.0, 2.7), sharex=True, constrained_layout=True)
 for col, (ativo, nome, titulo) in enumerate(CASOS):
     dia = ev.loc[(ev["ativo"] == ativo) & (ev["evento"] == nome), "data"].iloc[0]
     p = pd.read_csv(PROCESSED_DIR / f"painel_{ativo}.csv", parse_dates=["data"], index_col="data").dropna(subset=["r"])
