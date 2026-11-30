@@ -20,6 +20,7 @@ import pandas as pd
 import statsmodels.api as sm
 from scipy import stats
 from statsmodels.stats.diagnostic import acorr_ljungbox
+from statsmodels.stats.multitest import multipletests
 from statsmodels.tsa.api import VAR
 
 from config import MIN_NOTICIAS_DIA, N_PERMUTACOES, PROCESSED_DIR, RESULTS_DIR, SEED
@@ -194,6 +195,55 @@ def sem_tendencia(ativo):
     return linhas
 
 
+def sobreviventes():
+    """F) Todo teste noticia -> mercado que passou no FDR e no placebo circular (granger.csv), em qualquer
+    variavel de noticia, nao so S_prob. Efeito r: a mesma decomposicao do BTC (soma dos coeficientes da noticia
+    e teste conjunto em 2022-2024 e 2025-2026). Efeito |r|: HAR (d, w, m) + aquela variavel de noticia (em
+    modulo, se tem sinal), com p HAC e placebo do ganho de R2, como em analise_series.py."""
+    g = pd.read_csv(RESULTS_DIR / "granger.csv")
+    g = g[~g["primaria"] & (g["q_FDR"] < 0.05) & (g["p_placebo_circular"] < 0.05)]
+    linhas = []
+    for _, t in g.iterrows():
+        p = pd.read_csv(PROCESSED_DIR / f"painel_{t['ativo']}.csv", parse_dates=["data"], index_col="data")
+        p = p.dropna(subset=["r"])
+        p["log_N"] = np.log1p(p["N_t"])
+        x = p[t["causa"]].interpolate(limit_direction="both")
+        base = {"ativo": t["ativo"], "causa": t["causa"], "efeito": t["efeito"], "lags": int(t["lags_BIC"]),
+                "q_FDR": t["q_FDR"], "p_placebo_granger": t["p_placebo_circular"]}
+        if t["efeito"] == "r":
+            L = int(t["lags_BIC"])
+            d = pd.DataFrame({"y": p["r"].shift(-1)})
+            for k in range(L):
+                d[f"r{k}"], d[f"x{k}"] = p["r"].shift(k), x.shift(k)
+            d, cols = d.dropna(), [f"x{k}" for k in range(L)]
+            for trecho, s in (("tudo", d), ("2022-2024", d[d.index < "2025-01-01"]), ("2025-2026", d[d.index >= "2025-01-01"])):
+                m = sm.OLS(s["y"], sm.add_constant(s.drop(columns="y"))).fit(cov_type="HAC", cov_kwds={"maxlags": 5})
+                linhas.append({**base, "verificacao": f"decomposicao {trecho}", "soma_coef": m.params[cols].sum(),
+                               "p": float(m.f_test(", ".join(f"{c} = 0" for c in cols)).pvalue)})
+        else:
+            v = p["r"].abs()
+            termo = x if t["causa"] == "log_N" else x.abs()
+            d = pd.DataFrame({"y": v.shift(-1), "d": v, "w": v.rolling(5).mean(), "m": v.rolling(22).mean(),
+                              "r_t": p["r"], "x": termo}).dropna()
+            d = (d - d.mean()) / d.std()
+            # "HAR": como no artigo; "HAR + r_t": o retorno do dia (com sinal) entra como controle do efeito alavancagem
+            for nome, ctrl in (("HAR", ["d", "w", "m"]), ("HAR + r_t", ["d", "w", "m", "r_t"])):
+                m0 = sm.OLS(d["y"], sm.add_constant(d[ctrl])).fit(cov_type="HAC", cov_kwds={"maxlags": 5})
+                m1 = sm.OLS(d["y"], sm.add_constant(d[ctrl + ["x"]])).fit(cov_type="HAC", cov_kwds={"maxlags": 5})
+                X0, Y, n = sm.add_constant(d[ctrl]).values, d["y"].values, len(d)
+                r2 = lambda X: 1 - np.sum((Y - X @ np.linalg.lstsq(X, Y, rcond=None)[0]) ** 2) / np.sum((Y - Y.mean()) ** 2)
+                nulos = np.array([r2(np.column_stack([X0, np.roll(d["x"].values, rng.integers(30, n - 30))])) - m0.rsquared
+                                  for _ in range(N_PERMUTACOES)])
+                dR2 = m1.rsquared - m0.rsquared
+                linhas.append({**base, "verificacao": nome, "coef": m1.params["x"], "p": m1.pvalues["x"],
+                               "dR2": dR2, "p_placebo_dR2": (1 + np.sum(nulos >= dR2)) / (1 + N_PERMUTACOES)})
+    f = pd.DataFrame(linhas)
+    for nome in ("HAR", "HAR + r_t"):  # FDR entre os testes de volatilidade de cada especificacao
+        ok = f["verificacao"] == nome
+        f.loc[ok, "q_placebo_dR2"] = multipletests(f.loc[ok, "p_placebo_dR2"], method="fdr_bh")[1]
+    return f
+
+
 if __name__ == "__main__":
     a = pd.DataFrame([direcao_r_para_s(painel(x), x) for x in ("PETR4", "BTC", "ETH")])
     b = corte()
@@ -202,13 +252,15 @@ if __name__ == "__main__":
     b.to_csv(RESULTS_DIR / "robustez_corte.csv", index=False)
     c.to_csv(RESULTS_DIR / "robustez_titulo.csv", index=False)
     d = pd.DataFrame([l for x in ("PETR4", "BTC", "ETH") for l in har_com_sinal(x)])  # depois de A, B e C
-    from statsmodels.stats.multitest import multipletests
     d["q_FDR_placebo"] = multipletests(d["p_placebo_dR2"], method="fdr_bh")[1]  # familia: as 9 linhas de D
     d.to_csv(RESULTS_DIR / "robustez_har_sinal.csv", index=False)
     print("\n== D) HAR com S com sinal\n", d.round(4).to_string(index=False))
     e = pd.DataFrame([l for x in ("PETR4", "BTC", "ETH") for l in sem_tendencia(x)])  # depois de A-D
     e.to_csv(RESULTS_DIR / "robustez_tendencia.csv", index=False)
     print("\n== E) tendencia\n", e.round(4).to_string(index=False))
+    f = sobreviventes()  # depois de A-E
+    f.to_csv(RESULTS_DIR / "robustez_sobreviventes.csv", index=False)
+    print("\n== F) noticia -> mercado que passou no FDR e no placebo\n", f.round(4).to_string(index=False))
     pd.set_option("display.width", 250)
     print("== A) r -> S_prob\n", a.round(4).to_string(index=False))
     print("\n== B) corte das 17h (PETR4)\n", b.round(4).to_string(index=False))
