@@ -88,4 +88,37 @@ eixos[0].set_ylabel("$S^{prob}$ padronizado")
 eixos[0].legend(loc="lower left", handletextpad=0.3, borderaxespad=0.2)
 fig.savefig(GRAFICOS_DIR / "maiores_movimentos.pdf")
 plt.close(fig)
+# --- dois casos reais: preco e S_prob em volta de um evento confirmado (eventos_conhecidos.csv) ---
+from config import PROCESSED_DIR
+
+# (ativo, evento em eventos_conhecidos.csv, titulo curto do quadro)
+CASOS = [("BTC", "Quebra da FTX", "BTC: quebra da FTX"),
+         ("PETR4", "Demissão do presidente da Petrobras", "PETR4: troca do presidente")]
+JAN = 10  # pregoes (ou dias, nas criptos) antes e depois do evento
+ev = pd.read_csv(RESULTS_DIR / "eventos_conhecidos.csv", parse_dates=["data"])
+fig, eixos = plt.subplots(2, 2, figsize=(7.0, 3.4), sharex=True, constrained_layout=True)
+for col, (ativo, nome, titulo) in enumerate(CASOS):
+    dia = ev.loc[(ev["ativo"] == ativo) & (ev["evento"] == nome), "data"].iloc[0]
+    p = pd.read_csv(PROCESSED_DIR / f"painel_{ativo}.csv", parse_dates=["data"], index_col="data").dropna(subset=["r"])
+    i = p.index.get_loc(dia)
+    w = p.iloc[i - JAN:i + JAN + 1]
+    k = np.arange(-JAN, JAN + 1)
+    preco = 100 * np.exp(w["r"].cumsum() - w["r"].iloc[0])  # 100 no primeiro dia da janela
+    topo, base = eixos[0, col], eixos[1, col]
+    for ax in (topo, base):
+        ax.axvline(0, color=GRADE, lw=6, zorder=0)
+    topo.plot(k, preco.values, color=TINTA, marker="o", ms=2.5, lw=1)
+    topo.set_title(f"{titulo} ({dia:%d/%m/%Y})")
+    base.axhline(p["S_prob"].mean(), color=CINZA, ls="--", lw=0.8, label="média do período")
+    base.plot(k, w["S_prob"].values, color=TINTA, marker="s", ms=2.5, lw=1)
+    base.set_xlabel("dias em relação ao evento")
+    for ax in (topo, base):
+        ax.xaxis.set_major_formatter(virgula)
+        ax.yaxis.set_major_formatter(virgula)
+eixos[0, 0].set_ylabel("preço (início = 100)")
+eixos[1, 0].set_ylabel("$S^{prob}$")
+eixos[1, 0].legend(loc="lower left", handletextpad=0.3, borderaxespad=0.2)
+fig.savefig(GRAFICOS_DIR / "casos.pdf")
+plt.close(fig)
+
 print("figuras em", GRAFICOS_DIR)
