@@ -81,11 +81,14 @@ def manchete_tex(titulo, ativo):
     """Escapa para LaTeX, marca o titulo truncado na fonte com [...] e poe em italico as manchetes em ingles."""
     t = "".join(ESCAPE.get(c, c) for c in titulo).rstrip()
     if t.endswith("...") or t.endswith("…"):
-        t = t.rstrip(".…").rstrip() + r" [\ldots]"
+        t = t.rstrip(".…").rstrip()
+        t = t.rsplit(" ", 1)[0] if " " in t else t  # a ultima palavra pode estar cortada ("Nov" de "Nova York")
+        t += r" [\ldots]"
     return rf"\textit{{{t}}}" if TODOS_ATIVOS[ativo]["tipo"] != "acao" else t
 
 
-assert manchete_tex("em Nov...", "PETR4") == r"em Nov [\ldots]" and manchete_tex("a", "BTC") == r"\textit{a}"
+assert manchete_tex("derruba ações em Nov...", "PETR4") == r"derruba ações em [\ldots]"
+assert manchete_tex("a", "BTC") == r"\textit{a}"
 linhas = []
 for ativo in ("PETR4", "BTC"):
     for sentido in ("alta", "queda"):
