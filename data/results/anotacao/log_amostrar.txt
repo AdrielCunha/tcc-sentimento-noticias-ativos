@@ -1,0 +1,35 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 5080.18it/s]
+  256/1360
+  512/1360
+  768/1360
+  1024/1360
+  1280/1360
+  1360/1360
+  256/720
+  512/720
+  720/720
+  256/720
+  512/720
+  720/720
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights:   6%|▌         | 12/201 [00:00<00:01, 101.78it/s]Loading weights:  11%|█▏        | 23/201 [00:00<00:02, 71.58it/s] Loading weights:  16%|█▌        | 32/201 [00:00<00:02, 76.09it/s]Loading weights:  22%|██▏       | 45/201 [00:00<00:01, 93.37it/s]Loading weights:  27%|██▋       | 55/201 [00:00<00:01, 89.19it/s]Loading weights:  35%|███▌      | 71/201 [00:00<00:01, 106.91it/s]Loading weights:  42%|████▏     | 84/201 [00:00<00:01, 107.16it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 216.94it/s]
+  256/1680
+  512/1680
+  768/1680
+  1024/1680
+  1280/1680
+  1536/1680
+  1680/1680
+  256/1120
+  512/1120
+  768/1120
+  1024/1120
+  1120/1120
+700 manchetes; sobreposicao de 150. Planilhas em D:\TCC\implementacao\data\results\anotacao
+modelo  neg  neu  pos
+ativo                
+BTC      70   70   70
+ETH      46   48   46
+ITUB4    30   30   30
+PETR4    58   56   56
+VALE3    30   30   30

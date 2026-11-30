@@ -1,5 +1,19 @@
 # Sentimento de notícias financeiras e preços de ativos (TCC2)
 
+![Python](https://img.shields.io/badge/python-3-3776AB?logo=python&logoColor=white)
+![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-green)
+![Dados](https://img.shields.io/badge/dados-GDELT%20%7C%20CVM%20%7C%20Yahoo-lightgrey)
+
+O sentimento das manchetes antecede o preço, ou só vem depois dele? Este repositório mede o sentimento de
+422 mil manchetes do GDELT com FinBERT e o compara com os preços de PETR4, VALE3, ITUB4, Bitcoin e Ethereum,
+com testes desenhados para não confundir coincidência com relação.
+
+![Preço e sentimento em torno de dois eventos](graficos/casos.png)
+
+*Preço (em cima, início da janela = 100) e sentimento diário $S^{prob}$ (embaixo) dez dias antes e depois da
+quebra da FTX e da troca do presidente da Petrobras. Nos dois casos, o sentimento muda junto com o preço ou
+depois dele.*
+
 Implementação do TCC de Adriel dos Santos Cunha (Engenharia de Computação, UNIFEI, *campus* Itabira),
 orientado pelo Prof. Walter Aoiama Nagai.
 
@@ -87,7 +101,31 @@ requisições por limitação de taxa. Esses scripts não fazem parte do pipelin
   Placebos por deslocamento circular (1.000 réplicas). Placebo cruzado entre classes de ativo (nunca
   BTC↔ETH, que têm correlação de 0,85). Autoteste com notícias aleatórias.
 
-## Pendente
+## Validação humana
 
-- `data/results/anotacao/` está fora do repositório até o fim da anotação humana, que é cega: o gabarito
-  contém a previsão do modelo.
+`data/results/anotacao/` traz a amostra de 700 manchetes (`gabarito.csv`, com a previsão do modelo) e as
+planilhas dos anotadores, que fizeram a anotação às cegas. `python src/validacao.py avaliar` recalcula
+acurácia, kappa, alfa de Krippendorff e os intervalos por *bootstrap*.
+
+## Estrutura
+
+```
+src/              scripts do pipeline (um por etapa)
+data/raw/         preços, fatos relevantes da CVM e linha do tempo do GDELT
+data/processed/   sentimento de cada manchete e painéis diários por ativo
+data/results/     tabelas e logs de cada análise
+graficos/         figuras do artigo
+rodar_tudo.py     refaz todas as análises
+```
+
+## Dados e licença
+
+O código está sob a licença MIT (`LICENSE`). Os dados vêm de fontes públicas e seguem os termos delas:
+GDELT (uso livre com citação), dados abertos da CVM e preços do Yahoo Finance via `yfinance`. As manchetes
+pertencem aos seus veículos; o repositório guarda só o título, o endereço e as medidas calculadas.
+
+## Como citar
+
+> CUNHA, Adriel dos Santos. *Análise do impacto do sentimento de notícias financeiras em ativos do mercado
+> de ações brasileiro e do mercado de criptomoedas.* Trabalho de Conclusão de Curso (Engenharia de
+> Computação), Universidade Federal de Itajubá, *campus* Itabira, 2026. Orientador: Walter Aoiama Nagai.

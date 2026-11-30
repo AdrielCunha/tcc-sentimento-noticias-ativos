@@ -10,9 +10,6 @@ data/raw/precos/
 data/raw/log_*.txt
 data/processed/log_*.txt
 
-# anotacao humana cega em andamento: o gabarito tem a previsao do modelo
-data/results/anotacao/
-
 # plano de junho/2026, substituido pelo README
 PLANO_IMPLEMENTACAO.md
 notebooks/
